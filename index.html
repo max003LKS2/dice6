@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Aventuras D&D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐉 Gerador de Aventuras D&D 5e 🐉</h1>
+            <p>Crie aventuras épicas com eventos aleatórios, combates e recompensas!</p>
+        </header>
+
+        <!-- Seção de Rolador de Dados (Sempre Visível) -->
+        <div class="dice-roller-section">
+            <h3>🎲 Rolador de Dados D&D</h3>
+            <div class="dice-options">
+                <button class="dice-btn" onclick="rollDiceSimple('d2')">d2</button>
+                <button class="dice-btn" onclick="rollDiceSimple('d4')">d4</button>
+                <button class="dice-btn" onclick="rollDiceSimple('d6')">d6</button>
+                <button class="dice-btn" onclick="rollDiceSimple('d8')">d8</button>
+                <button class="dice-btn" onclick="rollDiceSimple('d10')">d10</button>
+                <button class="dice-btn" onclick="rollDiceSimple('d12')">d12</button>
+                <button class="dice-btn" onclick="rollDiceSimple('d20')">d20</button>
+                <button class="dice-btn" onclick="rollDiceSimple('d100')">d100</button>
+            </div>
+            <div id="diceResult" class="dice-result hidden"></div>
+        </div>
+
+        <div class="main-content">
+            <!-- Menu Principal -->
+            <div id="mainMenu" class="menu-section">
+                <h2>Configuração da Aventura</h2>
+                
+                <!-- Informações sobre Atributos dos Personagens -->
+                <div class="character-info">
+                    <h3>📋 Criação de Fichas de Personagens</h3>
+                    <p>Ao criar sua ficha de personagem, distribua seus atributos seguindo estas diretrizes:</p>
+                    <ul>
+                        <li><strong>HP (Pontos de Vida):</strong> Mínimo: 10 | Máximo: 50</li>
+                        <li><strong>Poder (Dano Base):</strong> Mínimo: 1 | Máximo: 10</li>
+                        <li><strong>Defesa (Redução de Dano):</strong> Mínimo: 0 | Máximo: 10</li>
+                    </ul>
+                    <p style="font-size: 0.9em; color: #b0b0b0; margin-top: 10px;">
+                        💡 <strong>Dica:</strong> Você tem um total de 20 pontos para distribuir entre os atributos. 
+                        Uma distribuição equilibrada seria: HP 8, Poder 6, Defesa 6. Escolha sua estratégia!
+                    </p>
+                </div>
+                
+                <div class="config-grid">
+                    <div class="config-item">
+                        <label for="difficulty">⚔️ Dificuldade (1-6)</label>
+                        <input type="range" id="difficulty" min="1" max="6" value="3" class="slider">
+                        <div class="slider-value"><span id="difficultyValue">3</span></div>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button onclick="generateAdventure()" class="btn btn-primary">🗺️ Gerar Aventura</button>
+                </div>
+            </div>
+
+            <!-- Resultado da Aventura -->
+            <div id="adventureResult" class="section hidden">
+                <div id="dungeonInfo" style="display: none;"></div>
+                <div id="adventureContent"></div>
+                <div id="actionButtons" class="adventure-buttons" style="display: none;"></div>
+                <button onclick="backToMenu()" class="btn btn-secondary">🔙 Voltar ao Menu</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Desenvolvido com Clauber para aventureiros</p>
+        </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+{
+    "1": [
+        {
+            "item": "Ombro",
+            "descricao": "Você recebe um golpe de espada no ombro. Role 1d100 para determinar a gravidade do dano. Adicione um bônus de dor multiplicado por 1d4 para a intensidade da lesão."
+        },
+        {
+            "item": "Perna Direita",
+            "descricao": "Uma pedra atinge sua perna direita com grande força. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 1d6, afetando a capacidade de movimentação."
+        },
+        {
+            "item": "Braço Esquerdo",
+            "descricao": "Uma lâmina corta seu braço esquerdo de forma superficial. Role 1d100 para verificar a gravidade do corte. O bônus de dor será multiplicado por 1d4."
+        },
+        {
+            "item": "Peito",
+            "descricao": "Você é atingido por uma flecha no peito, que perfura sua armadura. Role 1d100 para determinar a gravidade do ferimento. A dor será multiplicada por 1d6."
+        },
+        {
+            "item": "Cabeça",
+            "descricao": "Uma rocha atinge sua cabeça, causando grande desorientação. Role 1d100 para determinar a gravidade da lesão. A dor será multiplicada por 1d4."
+        }
+    ],
+    "2": [
+        {
+            "item": "Ombro",
+            "descricao": "Você recebe um golpe forte de machado no ombro. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 2d4, dificultando o movimento."
+        },
+        {
+            "item": "Joelho",
+            "descricao": "Você recebe um golpe no joelho, que causa uma dor intensa. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 1d6, prejudicando sua agilidade."
+        },
+        {
+            "item": "Costas",
+            "descricao": "Você é atingido por um golpe nas costas. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 2d4, diminuindo sua resistência."
+        },
+        {
+            "item": "Abdômen",
+            "descricao": "Uma lâmina afiada atinge seu abdômen. Role 1d100 para determinar a gravidade da lesão. O bônus de dor será multiplicado por 1d6, causando dificuldades em suas ações."
+        },
+        {
+            "item": "Torso",
+            "descricao": "Você recebe um impacto forte no torso. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 1d6, afetando sua capacidade de lutar."
+        }
+    ],
+    "3": [
+        {
+            "item": "Ombro Direito",
+            "descricao": "Você é atingido por uma lâmina pesada no ombro. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 2d6, dificultando gravemente o movimento."
+        },
+        {
+            "item": "Coxa Esquerda",
+            "descricao": "Uma pedra gigantesca atinge sua coxa esquerda, causando dor profunda. Role 1d100 para determinar a gravidade da lesão. O bônus de dor será multiplicado por 2d6, afetando sua capacidade de correr."
+        },
+        {
+            "item": "Pescoço",
+            "descricao": "Você é atingido em cheio no pescoço por um golpe mortal. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 2d6, afetando sua respiração e movimento."
+        },
+        {
+            "item": "Espinha",
+            "descricao": "Você recebe um golpe direto na espinha. Role 1d100 para determinar o dano. O bônus de dor será multiplicado por 2d6, dificultando seus movimentos e ataques."
+        },
+        {
+            "item": "Pernas (Ambas)",
+            "descricao": "Você é atingido nas duas pernas por uma explosão. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 2d6, reduzindo severamente sua velocidade de movimento."
+        }
+    ],
+    "4": [
+        {
+            "item": "Pernas (Ambas)",
+            "descricao": "Você é atingido por um impacto brutal em ambas as pernas, causando fraturas. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 3d6, causando uma severa perda de movimento."
+        },
+        {
+            "item": "Torso",
+            "descricao": "Um golpe maciço atinge seu torso, quebrando suas costelas. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 3d6, afetando sua capacidade de respirar e lutar."
+        },
+        {
+            "item": "Braços (Ambos)",
+            "descricao": "Você é atingido com força nas duas mãos, quebrando os ossos. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 3d4, dificultando suas ações de combate."
+        },
+        {
+            "item": "Cabeça",
+            "descricao": "Você recebe um golpe forte na cabeça, causando uma concussão. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 3d4, afetando sua capacidade de agir."
+        },
+        {
+            "item": "Estômago",
+            "descricao": "Uma lâmina afiada atinge seu estômago. Role 1d100 para determinar o dano. O bônus de dor será multiplicado por 3d4, prejudicando sua capacidade de se manter em combate."
+        }
+    ],
+    "5": [
+        {
+            "item": "Pernas (Ambas)",
+            "descricao": "Você é atingido em ambas as pernas por um ataque que quase as parte. Role 1d100 para calcular a gravidade do dano. O bônus de dor será multiplicado por 4d6, reduzindo drasticamente sua capacidade de movimento."
+        },
+        {
+            "item": "Cabeça",
+            "descricao": "Você é atingido com uma força mortal na cabeça. Role 1d100 para determinar o dano. O bônus de dor será multiplicado por 4d6, deixando você desorientado e incapaz de agir por um tempo."
+        },
+        {
+            "item": "Torso",
+            "descricao": "Você recebe um golpe devastador no torso, quebrando múltiplas costelas e órgãos internos. Role 1d100 para determinar o dano. O bônus de dor será multiplicado por 4d6, causando grandes dificuldades para respirar e lutar."
+        },
+        {
+            "item": "Espinha",
+            "descricao": "O golpe em sua espinha pode ter danificado seriamente sua coluna. Role 1d100 para calcular a gravidade do dano. O bônus de dor será multiplicado por 4d6, limitando permanentemente sua mobilidade."
+        },
+        {
+            "item": "Braços (Ambos)",
+            "descricao": "Você perde completamente a função de ambos os braços devido a um ataque direto e forte. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 4d6, dificultando qualquer ação física."
+        }
+    ],
+    "6": [
+        {
+            "item": "Cabeça",
+            "descricao": "Você recebe um golpe devastador na cabeça. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 5d6, deixando você desorientado e incapaz de agir corretamente por vários turnos."
+        },
+        {
+            "item": "Espinha",
+            "descricao": "Um golpe certeiro atinge sua espinha, causando um dano severo. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 5d6, e sua capacidade de se mover é extremamente prejudicada por um longo período."
+        },
+        {
+            "item": "Torso",
+            "descricao": "Você é atingido por um ataque tão forte que seus ossos são quebrados. Role 1d100 para determinar a gravidade do dano. O bônus de dor será multiplicado por 5d6, afetando sua respiração e resistência."
+        },
+        {
+            "item": "Pernas (Ambas)",
+            "descricao": "Ambas as suas pernas são atingidas com força imensa, quebrando os ossos e dificultando qualquer movimento. Role 1d100 para determinar o grau do dano. O bônus de dor será multiplicado por 5d6, dificultando sua mobilidade drasticamente."
+        },
+        {
+            "item": "Braços (Ambos)",
+            "descricao": "Você perde a função de ambos os braços devido a um ataque brutal, com as articulações e ossos quebrados. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 5d6, impossibilitando o uso das mãos por vários turnos."
+        },
+        {
+            "item": "Coração",
+            "descricao": "Uma lâmina afiada perfura seu peito, atingindo o coração. O dano é imenso. Role 1d100 para determinar a gravidade do ferimento. O bônus de dor será multiplicado por 5d6, resultando em uma perda de 10 pontos de vida imediatamente, e você sofre de grande fraqueza."
+        },
+        {
+            "item": "Pescoço",
+            "descricao": "Você recebe um golpe fatal no pescoço, e sente uma dor intensa. Role 1d100 para calcular o dano. O bônus de dor será multiplicado por 5d6, resultando em dificuldade extrema para respirar e em um risco de morte iminente."
+        },
+        {
+            "item": "Face",
+            "descricao": "Sua face é atingida por uma enorme pedra ou por uma lâmina afiada, causando grandes danos. Role 1d100 para verificar o grau de dano. O bônus de dor será multiplicado por 5d6, resultando em cegueira temporária ou perda de visão por turnos."
+        },
+        {
+            "item": "Estômago",
+            "descricao": "Você é atingido diretamente no estômago por uma lança, causando uma dor aguda. Role 1d100 para determinar o dano. O bônus de dor será multiplicado por 5d6, resultando em perda de 6 pontos de vida imediatos e dificuldades para se concentrar."
+        },
+        {
+            "item": "Língua e Garganta",
+            "descricao": "Um golpe atingiu sua garganta ou língua, causando dano severo e dor extrema. Role 1d100 para calcular a gravidade do dano. O bônus de dor será multiplicado por 5d6, resultando em uma incapacidade de falar ou respirar corretamente."
+        }
+    ]
+}

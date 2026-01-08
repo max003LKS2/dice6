@@ -1,0 +1,254 @@
+{
+    "1": [
+        {
+            "item": "Uma poção de cura menor",
+            "descricao": "Uma poção simples que cura pequenas feridas e restaura 10 pontos de vida."
+        },
+        {
+            "item": "10 peças de ouro",
+            "descricao": "O suficiente para comprar uma refeição ou alguns itens básicos."
+        },
+        {
+            "item": "Um mapa antigo rasgado",
+            "descricao": "Um mapa envelhecido que pode levar a uma área misteriosa ou perdida no tempo."
+        },
+        {
+            "item": "Uma carta de um desconhecido",
+            "descricao": "Uma carta selada com um símbolo misterioso, sem destinatário claro."
+        },
+        {
+            "item": "Uma pequena bolsa de ervas curativas",
+            "descricao": "Contém ervas que podem ser usadas para curar ferimentos menores quando aplicadas."
+        },
+        {
+            "item": "Uma capa rasgada que confere +1 de proteção",
+            "descricao": "Uma capa simples, mas com propriedades mágicas que oferecem um leve aumento na defesa."
+        },
+        {
+            "item": "Um saco de dormir confortável",
+            "descricao": "Um saco de dormir que garante uma boa noite de sono, permitindo recuperação de cansaço."
+        },
+        {
+            "item": "Uma pena mágica que escreve sozinha",
+            "descricao": "Uma pena encantada que escreve o que for dito ao seu redor."
+        },
+        {
+            "item": "Uma chave enferrujada de uma porta misteriosa",
+            "descricao": "Uma chave antiga que parece ter sido feita para abrir uma porta que não se sabe onde está."
+        },
+        {
+            "item": "Uma lanterna que nunca apaga",
+            "descricao": "Uma lanterna mágica que brilha sem parar, mesmo sem combustível."
+        }
+    ],
+    "2": [
+        {
+            "item": "Uma espada curta +1",
+            "descricao": "Uma espada afiada que proporciona um bônus de +1 em ataques."
+        },
+        {
+            "item": "50 peças de ouro",
+            "descricao": "Uma quantidade razoável de ouro, o suficiente para uma boa compra."
+        },
+        {
+            "item": "Um pergaminho de Identificação",
+            "descricao": "Permite identificar itens mágicos desconhecidos com um toque."
+        },
+        {
+            "item": "Uma capa de invisibilidade temporária",
+            "descricao": "Esta capa confere invisibilidade por 1 hora, mas pode ser detectada por magias poderosas."
+        },
+        {
+            "item": "Uma corda mágica de 10 metros",
+            "descricao": "Uma corda que pode ser esticada ou encolhida conforme a necessidade."
+        },
+        {
+            "item": "Um frasco de poção de cura média",
+            "descricao": "Uma poção que cura até 30 pontos de vida ao ser consumida."
+        },
+        {
+            "item": "Uma adaga envenenada",
+            "descricao": "Uma adaga afiada com veneno mortal, causando dano adicional ao alvo."
+        },
+        {
+            "item": "Uma bota de velocidade",
+            "descricao": "Aumenta a velocidade de movimento do portador em 20% por 1 hora."
+        },
+        {
+            "item": "Um anel que aumenta a percepção",
+            "descricao": "Este anel melhora os sentidos, permitindo detectar pequenas mudanças no ambiente."
+        },
+        {
+            "item": "Uma corda que se estende até 20 metros",
+            "descricao": "Esta corda mágica pode ser esticada até 20 metros com um simples comando mental."
+        }
+    ],
+    "3": [
+        {
+            "item": "Um anel de proteção",
+            "descricao": "Este anel oferece resistência contra ataques mágicos, reduzindo o dano recebido."
+        },
+        {
+            "item": "Um favor de um nobre local",
+            "descricao": "Receberá ajuda de um nobre, que pode fornecer informações ou recursos úteis."
+        },
+        {
+            "item": "200 peças de ouro",
+            "descricao": "Uma soma considerável de ouro, suficiente para compras de médio porte."
+        },
+        {
+            "item": "Uma lâmpada de bronze com um espírito elemental",
+            "descricao": "Um espírito elemental reside nesta lâmpada, pronto para ajudar em tarefas simples."
+        },
+        {
+            "item": "Uma pedra que dá visão no escuro",
+            "descricao": "Uma pedra que emite uma luz suave, permitindo ver no escuro."
+        },
+        {
+            "item": "Uma poção de invisibilidade",
+            "descricao": "Uma poção rara que confere invisibilidade ao usuário por 10 minutos."
+        },
+        {
+            "item": "Uma capa que aumenta a furtividade",
+            "descricao": "Esta capa mágica melhora a habilidade do portador em se esconder e se mover silenciosamente."
+        },
+        {
+            "item": "Um escudo encantado (+1 de defesa)",
+            "descricao": "Este escudo oferece um bônus mágico de +1 à defesa do portador."
+        },
+        {
+            "item": "Um amuleto que bloqueia ataques psíquicos",
+            "descricao": "Um amuleto que impede que ataques psíquicos afetem o portador."
+        },
+        {
+            "item": "Uma espada curta com runas de fogo",
+            "descricao": "Uma espada mágica que inflige dano de fogo adicional aos inimigos."
+        }
+    ],
+    "4": [
+        {
+            "item": "Armadura de Placas de Mithril",
+            "descricao": "Uma armadura leve e resistente, feita de mithril, oferecendo excelente proteção sem pesar."
+        },
+        {
+            "item": "Varinha de Bolas de Fogo",
+            "descricao": "Uma varinha mágica que dispara bolas de fogo, causando dano em área aos inimigos."
+        },
+        {
+            "item": "Um elixir de resistência a fogo",
+            "descricao": "Uma poção que concede resistência total ao fogo por 1 hora."
+        },
+        {
+            "item": "Uma lança mágica +1",
+            "descricao": "Uma lança encantada que proporciona um bônus de +1 em ataques e dano."
+        },
+        {
+            "item": "Uma caixa musical encantada",
+            "descricao": "Uma caixa que toca uma melodia encantada, criando um ambiente de calma e foco."
+        },
+        {
+            "item": "Um cajado de curas poderosas",
+            "descricao": "Este cajado permite ao portador lançar feitiços poderosos de cura."
+        },
+        {
+            "item": "Uma mochila que nunca fica pesada",
+            "descricao": "Esta mochila mágica pode armazenar uma quantidade ilimitada de itens sem aumentar de peso."
+        },
+        {
+            "item": "Um elmo que permite entender qualquer língua",
+            "descricao": "Este elmo confere ao portador a habilidade de entender e falar qualquer língua."
+        },
+        {
+            "item": "Uma poção que confere força sobrenatural por 1 hora",
+            "descricao": "Uma poção rara que aumenta a força física do portador de forma significativa por 1 hora."
+        },
+        {
+            "item": "Uma bota encantada que permite saltos enormes",
+            "descricao": "Estas botas aumentam a capacidade de salto do portador, permitindo saltos de grandes distâncias."
+        }
+    ],
+    "5": [
+        {
+            "item": "Um item maravilhoso raro",
+            "descricao": "Um item mágico de grande poder e raridade, com propriedades misteriosas."
+        },
+        {
+            "item": "O título de propriedade de um pequeno castelo",
+            "descricao": "Um título de propriedade de um castelo abandonado, com a promessa de riquezas e mistérios."
+        },
+        {
+            "item": "Uma espada longa com runas antigas",
+            "descricao": "Uma espada com runas mágicas gravadas em sua lâmina, causando dano extra a criaturas mágicas."
+        },
+        {
+            "item": "Um pergaminho com o feitiço de Teleportação",
+            "descricao": "Um pergaminho antigo que permite ao portador se teletransportar para qualquer lugar que já tenha visitado."
+        },
+        {
+            "item": "Um cristal mágico que pode curar uma ferida fatal",
+            "descricao": "Um cristal raro que tem o poder de curar até as feridas mais graves."
+        },
+        {
+            "item": "Uma capa que dá resistência a todos os elementos",
+            "descricao": "Esta capa mágica oferece resistência a fogo, gelo, eletricidade e outros elementos."
+        },
+        {
+            "item": "Uma coroa de poder real que confere autoridade",
+            "descricao": "Uma coroa que concede ao portador autoridade e respeito instantâneo sobre os outros."
+        },
+        {
+            "item": "Uma espada de duas lâminas +2",
+            "descricao": "Uma espada de duas lâminas mágicas que confere um bônus de +2 em ataques e dano."
+        },
+        {
+            "item": "Uma caixa que gera 100 peças de ouro por dia",
+            "descricao": "Uma caixa mágica que gera 100 peças de ouro todos os dias, sem parar."
+        },
+        {
+            "item": "Uma gema que permite a leitura de pensamentos",
+            "descricao": "Uma gema encantada que permite ao portador ler os pensamentos das pessoas próximas."
+        }
+    ],
+    "6": [
+        {
+            "item": "Uma espada lendária senciente",
+            "descricao": "Uma espada antiga com uma alma própria, que pode conversar com o portador e dar conselhos."
+        },
+        {
+            "item": "Um desejo concedido por um Djinn",
+            "descricao": "Um poder incomensurável. Um Djinn concede ao portador um desejo, que pode alterar a realidade."
+        },
+        {
+            "item": "Uma coroa encantada que confere poder sobre os mortos",
+            "descricao": "Uma coroa que permite ao portador controlar os mortos, trazendo-os de volta à vida como servos."
+        },
+        {
+            "item": "Uma capa que permite voar por 10 minutos",
+            "descricao": "Esta capa permite ao portador voar por 10 minutos a uma velocidade surpreendente."
+        },
+        {
+            "item": "Uma chave para uma masmorra secreta cheia de riquezas",
+            "descricao": "Uma chave misteriosa que abre uma masmorra secreta, repleta de tesouros e monstros."
+        },
+        {
+            "item": "Uma pedra que controla o tempo por 1 minuto",
+            "descricao": "Uma pedra rara que permite ao portador controlar o fluxo do tempo por 1 minuto."
+        },
+        {
+            "item": "Um anel que permite controle sobre o fogo eterno",
+            "descricao": "Este anel confere controle total sobre chamas eternas, permitindo ao portador criar fogo em qualquer lugar."
+        },
+        {
+            "item": "Uma armadura de dragão que oferece resistência a todas as magias",
+            "descricao": "Uma armadura feita de escamas de dragão que oferece resistência a todos os tipos de magia."
+        },
+        {
+            "item": "Um pergaminho com o feitiço de ressuscitação",
+            "descricao": "Um pergaminho raro que pode trazer alguém de volta à vida, mesmo após a morte."
+        },
+        {
+            "item": "Uma bolsa infinita que armazena itens sem peso",
+            "descricao": "Uma bolsa mágica que pode armazenar qualquer quantidade de itens sem adicionar peso ao portador."
+        }
+    ]
+}

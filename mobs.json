@@ -1,0 +1,344 @@
+{
+    "1": [
+        {
+            "item": "Goblin",
+            "descricao": "Um pequeno goblin, ágil e traiçoeiro, armado com uma adaga enferrujada. Ele ataca com sua adaga causando 1d6 de dano. Goblins costumam atacar em grupos e são conhecidos por usar emboscadas. **Habilidade especial**: **Fuga rápida** – se um goblin for gravemente ferido, ele tenta escapar. **Fraqueza**: Golpes contundentes ou magias de área causam grande dano, pois os goblins são fracos fisicamente. **Como usar contra o jogador**: Eles tendem a atacar em grupos e podem tentar prender os jogadores com teias ou distraí-los enquanto outros atacam.\n\n**Vida**: 15 HP\n**Ataques**: 1) Adaga Enferrujada (1d6) | 2) Grito Assustador (1d4) | 3) Salto Tátiço (1d4)",
+            "hp": 15,
+            "poder": 2,
+            "ataques": [
+                {"nome": "Adaga Enferrujada", "dano": "1d6"},
+                {"nome": "Grito Assustador", "dano": "1d4"},
+                {"nome": "Salto Tático", "dano": "1d4"}
+            ]
+        },
+        {
+            "item": "Esqueleto",
+            "descricao": "Um esqueleto reanimado, armado com uma espada curta ou arco. Ele causa 1d6 de dano com sua espada ou 1d8 com seu arco. **Habilidade especial**: **Imunidade a veneno e doenças**, mas vulnerável a dano contundente e mágico. **Fraqueza**: Esqueletos são vulneráveis a magias de radiante e ataques contundentes (como martelos ou maças), o que pode causar grandes danos. **Como usar contra o jogador**: Eles podem ser usados em combate como *tropa de choque*, atacando em grupo e tentando cercar o jogador, mas são fracos contra magias.\n\n**Vida**: 20 HP\n**Ataques**: 1) Golpe de Espada Curta (1d6) | 2) Disparo de Arco (1d6) | 3) Cutilada (1d5)",
+            "hp": 20,
+            "poder": 3,
+            "ataques": [
+                {"nome": "Golpe de Espada Curta", "dano": "1d6"},
+                {"nome": "Disparo de Arco", "dano": "1d6"},
+                {"nome": "Cutilada", "dano": "1d5"}
+            ]
+        },
+        {
+            "item": "Lobo",
+            "descricao": "Um lobo faminto que ataca com rapidez. Seu ataque de mordida causa 2d4 de dano. **Habilidade especial**: **Ataque coordenado** – os lobos atacam em matilhas e podem receber bônus de dano quando atacam juntos. **Fraqueza**: O lobo é frágil em combate direto e é vulnerável a ataques de fogo e gelo. **Como usar contra o jogador**: Eles são rápidos e atacam em grupos, podendo cercar os jogadores e forçar uma batalha em que o jogador tem que escolher entre lutar ou fugir.\n\n**Vida**: 18 HP\n**Ataques**: 1) Mordida Rápida (1d6) | 2) Garrada (1d5) | 3) Investida (1d6)",
+            "hp": 18,
+            "poder": 2,
+            "ataques": [
+                {"nome": "Mordida Rápida", "dano": "1d6"},
+                {"nome": "Garrada", "dano": "1d5"},
+                {"nome": "Investida", "dano": "1d6"}
+            ]
+        },
+        {
+            "item": "Zumbi",
+            "descricao": "Um morto-vivo reanimado, com aparência cadavérica e com fome insaciável por carne humana. Seu ataque de mordida causa 1d6 + 1 de dano. **Habilidade especial**: **Imunidade a dano de veneno** e resistência a dano físico (meio dano de ataques físicos). **Fraqueza**: Zumbis são vulneráveis a dano radiante e ataques cortantes (espadas e lâminas afiadas). **Como usar contra o jogador**: Zumbis podem ser usados em situações de *desespero*, em que os jogadores devem tentar evitar ser cercados ou lutar contra uma horda.\n\n**Vida**: 22 HP\n**Ataques**: 1) Mordida Voraz (1d6) | 2) Arranhadela (1d5) | 3) Soco Podre (1d4)",
+            "hp": 22,
+            "poder": 3,
+            "ataques": [
+                {"nome": "Mordida Voraz", "dano": "1d6"},
+                {"nome": "Arranhadela", "dano": "1d5"},
+                {"nome": "Soco Podre", "dano": "1d4"}
+            ]
+        },
+        {
+            "item": "Orc",
+            "descricao": "Um orc forte e selvagem, armado com uma grande espada. Seu golpe com a espada causa 1d12 de dano. **Habilidade especial**: **Fúria** – Orcs entram em fúria e ganham bônus de dano durante combate. **Fraqueza**: Orcs são vulneráveis a ataques de precisão, como flechas ou magias que os atingem à distância. **Como usar contra o jogador**: Orcs são ótimos inimigos corpo a corpo, com forte resistência, e eles podem tentar intimidar ou provocar os jogadores durante o combate.\n\n**Vida**: 30 HP\n**Ataques**: 1) Grande Espada (1d6) | 2) Golpe Fúrico (1d6) | 3) Investida de Chifre (1d5)",
+            "hp": 30,
+            "poder": 4,
+            "ataques": [
+                {"nome": "Grande Espada", "dano": "1d6"},
+                {"nome": "Golpe Fúrico", "dano": "1d6"},
+                {"nome": "Investida de Chifre", "dano": "1d5"}
+            ]
+        }
+    ],
+    "2": [
+        {
+            "item": "Troll",
+            "descricao": "Um troll, uma criatura enorme e regenerativa. Ele ataca com mordida (2d6 + 2 de dano) e com garra (1d8 + 2 de dano). Sua habilidade de regeneração permite que ele recupere vida rapidamente, tornando-o difícil de derrotar. **Habilidade especial**: **Regeneração** – Trolls podem curar rapidamente se não forem feridos por fogo ou ácido. **Fraqueza**: O fogo e o ácido são a única coisa que pode impedir sua regeneração. **Como usar contra o jogador**: Trolls são difíceis de matar sem os ataques certos (fogo ou ácido), o que pode fazer os jogadores procurarem maneiras criativas de enfrentá-los.\n\n**Vida**: 50 HP\n**Ataques**: 1) Mordida Poderosa (2d8) | 2) Garrada Devastadora (2d6) | 3) Investida Regenerativa (2d6)",
+            "hp": 50,
+            "poder": 6,
+            "ataques": [
+                {"nome": "Mordida Poderosa", "dano": "2d8"},
+                {"nome": "Garrada Devastadora", "dano": "2d6"},
+                {"nome": "Investida Regenerativa", "dano": "2d6"}
+            ]
+        },
+        {
+            "item": "Aranha Gigante",
+            "descricao": "Uma aranha gigantesca, venenosa e mortal. Suas presas causam 2d6 de dano, e ela pode lançar teias pegajosas para prender os inimigos. **Habilidade especial**: **Teia pegajosa** – A aranha pode lançar teias que imobilizam seus inimigos por 1d6 turnos. **Fraqueza**: Embora forte, ela é vulnerável a ataques cortantes e fogo. **Como usar contra o jogador**: As aranhas podem ser usadas para emboscar os jogadores, criando situações em que eles precisam libertar-se de teias enquanto enfrentam ataques venenosos.\n\n**Vida**: 45 HP\n**Ataques**: 1) Picada Venenosa (2d8) | 2) Fio de Teia (2d6) | 3) Salto Predador (2d6)",
+            "hp": 45,
+            "poder": 5,
+            "ataques": [
+                {"nome": "Picada Venenosa", "dano": "2d8"},
+                {"nome": "Fio de Teia", "dano": "2d6"},
+                {"nome": "Salto Predador", "dano": "2d6"}
+            ]
+        },
+        {
+            "item": "Lich",
+            "descricao": "Um lich, um mago imortal que usou magia proibida para garantir sua imortalidade. Seu ataque mágico é devastador, causando 2d6 de dano, com magias adicionais que podem causar efeitos de necrose e drenagem de vida. **Habilidade especial**: **Necromancia** – Liches podem ressuscitar mortos como zumbis ou esqueletos para lutar ao seu lado. **Fraqueza**: Vulnerável a ataques radiante e magias que quebram sua concentração. **Como usar contra o jogador**: Os liches são inimigos que usam magias poderosas e podem ser um verdadeiro desafio para os jogadores. Use-os como chefes de masmorras, controlando uma horda de mortos-vivos.\n\n**Vida**: 55 HP\n**Ataques**: 1) Raio de Gelo (3d8) | 2) Drenagem de Vida (2d8) | 3) Explosão Mágica (2d10)",
+            "hp": 55,
+            "poder": 7,
+            "ataques": [
+                {"nome": "Raio de Gelo", "dano": "3d8"},
+                {"nome": "Drenagem de Vida", "dano": "2d8"},
+                {"nome": "Explosão Mágica", "dano": "2d10"}
+            ]
+        },
+        {
+            "item": "Dragão Jovem",
+            "descricao": "Um dragão jovem, com grandes garras e sopro de fogo. O sopro de fogo do dragão causa 2d10 de dano em uma área. Seus ataques com garras e mordida causam 2d6 e 2d8 de dano, respectivamente. **Habilidade especial**: **Sopro de Fogo** – Causa dano em área com 2d10 de dano. **Fraqueza**: Vulnerável a ataques de gelo e magia poderosa. **Como usar contra o jogador**: O dragão jovem pode ser um inimigo formidável para os jogadores, com ataques devastadores e resistência, mas pode ser derrotado com ataques mágicos bem posicionados.\n\n**Vida**: 70 HP\n**Ataques**: 1) Sopro de Fogo (3d10) | 2) Garrada com Chamas (3d8) | 3) Investida Ardente (2d10)",
+            "hp": 70,
+            "poder": 8,
+            "ataques": [
+                {"nome": "Sopro de Fogo", "dano": "3d10"},
+                {"nome": "Garrada com Chamas", "dano": "3d8"},
+                {"nome": "Investida Ardente", "dano": "2d10"}
+            ]
+        },
+        {
+            "item": "Golem de Pedra",
+            "descricao": "Um golem de pedra, pesado e imenso, com ataques devastadores. Seus golpes causam 2d6 de dano com suas enormes mãos de pedra, esmagando qualquer inimigo que se aproxime. **Habilidade especial**: **Imunidade a dano de veneno e feitiços fracos** – Golems são extremamente resistentes à maioria dos ataques mágicos básicos. **Fraqueza**: Vulnerável a ataques mágicos de alta energia, como feitiços de fogo ou raio. **Como usar contra o jogador**: O golem de pedra é um inimigo difícil de ser derrubado, mas os jogadores podem tentar usar magia poderosa para desintegrá-lo.\n\n**Vida**: 60 HP\n**Ataques**: 1) Soco Esmagador (3d8) | 2) Pancada com Bloco (3d8) | 3) Pisada Devastadora (2d10)",
+            "hp": 60,
+            "poder": 7,
+            "ataques": [
+                {"nome": "Soco Esmagador", "dano": "3d8"},
+                {"nome": "Pancada com Bloco", "dano": "3d8"},
+                {"nome": "Pisada Devastadora", "dano": "2d10"}
+            ]
+        }
+    ],
+    "3": [
+        {
+            "item": "Dragão Ancião",
+            "descricao": "Um dragão ancião, com poder incomensurável e uma fúria devastadora. Seu sopro de fogo causa 4d10 de dano, e suas garras e mordidas causam 4d6 de dano. Ele também possui uma resistência mágica imensa. **Habilidade especial**: **Sopro Elemental** – O sopro de fogo do dragão pode causar 4d10 de dano em área. **Fraqueza**: Vulnerável a ataques mágicos de radiante e magia elemental. **Como usar contra o jogador**: O dragão ancião pode ser usado como uma grande ameaça de final de campanha. Ele usará seus poderes para dominar os jogadores e destruir as defesas com sua magia.\n\n**Vida**: 120 HP\n**Ataques**: 1) Sopro Infernal Devastador (5d12) | 2) Garrada Ancestral (4d10) | 3) Mordida Cataclísmica (4d12)",
+            "hp": 120,
+            "poder": 12,
+            "ataques": [
+                {"nome": "Sopro Infernal Devastador", "dano": "5d12"},
+                {"nome": "Garrada Ancestral", "dano": "4d10"},
+                {"nome": "Mordida Cataclísmica", "dano": "4d12"}
+            ]
+        },
+        {
+            "item": "Beholder",
+            "descricao": "Um beholder, uma criatura flutuante com múltiplos olhos. Seus raios mágicos causam 3d6 de dano, variando entre efeitos como queima, paralisia ou morte instantânea, dependendo do olho ativo. **Habilidade especial**: **Raio Mágico** – Um raio de cada olho do beholder pode causar efeitos devastadores, como queima, paralisia ou até morte instantânea. **Fraqueza**: Vulnerável a ataques físicos rápidos e magia de negação. **Como usar contra o jogador**: O beholder é um inimigo imponente que pode atacar de várias formas, forçando os jogadores a lidar com múltiplas ameaças ao mesmo tempo.\n\n**Vida**: 100 HP\n**Ataques**: 1) Raio Petrificante (4d8) | 2) Raio de Desintegração (4d10) | 3) Raio de Morte Lenta (3d12)",
+            "hp": 100,
+            "poder": 10,
+            "ataques": [
+                {"nome": "Raio Petrificante", "dano": "4d8"},
+                {"nome": "Raio de Desintegração", "dano": "4d10"},
+                {"nome": "Raio de Morte Lenta", "dano": "3d12"}
+            ]
+        },
+        {
+            "item": "Demônio Infernal",
+            "descricao": "Um demônio infernal com poder destrutivo. Seu ataque físico causa 3d8 de dano, e seu toque infernal pode causar 3d6 de dano de fogo. Ele é capaz de invocar chamas infernais durante o combate. **Habilidade especial**: **Invocar Chamas Infernais** – Causa 3d6 de dano de fogo em área ao redor do demônio. **Fraqueza**: Vulnerável a ataques sagrados e feitiços de purificação. **Como usar contra o jogador**: O demônio infernal é uma ameaça que pode ser derrotada com habilidades de cura ou ataque sagrado, mas ele pode causar grandes danos com seu fogo infernal.\n\n**Vida**: 110 HP\n**Ataques**: 1) Punho Infernal (5d10) | 2) Toque de Fogo Eterno (4d10) | 3) Investida Ardente (4d12)",
+            "hp": 110,
+            "poder": 11,
+            "ataques": [
+                {"nome": "Punho Infernal", "dano": "5d10"},
+                {"nome": "Toque de Fogo Eterno", "dano": "4d10"},
+                {"nome": "Investida Ardente", "dano": "4d12"}
+            ]
+        },
+        {
+            "item": "Manticora",
+            "descricao": "Uma manticora, uma criatura com corpo de leão e asas de morcego. Ela ataca com sua cauda venenosa (2d8 + veneno), mordidas (2d6) e garras (2d6). **Habilidade especial**: **Cauda Venenosa** – O veneno da cauda causa 2d8 de dano extra a cada turno. **Fraqueza**: Vulnerável a ataques mágicos que causam paralisia ou desaceleração. **Como usar contra o jogador**: A manticora pode ser uma ameaça aérea, com seus ataques rápidos e veneno. Os jogadores devem se preparar para ataques aéreos e talvez ter antidotos contra o veneno.\n\n**Vida**: 95 HP\n**Ataques**: 1) Cauda Venenosa (4d10) | 2) Mordida Cortante (4d8) | 3) Varredura de Garras (4d8)",
+            "hp": 95,
+            "poder": 10,
+            "ataques": [
+                {"nome": "Cauda Venenosa", "dano": "4d10"},
+                {"nome": "Mordida Cortante", "dano": "4d8"},
+                {"nome": "Varredura de Garras", "dano": "4d8"}
+            ]
+        },
+        {
+            "item": "Kraken",
+            "descricao": "O Kraken, uma enorme criatura marinha com tentáculos esmagadores. Seus tentáculos causam 4d6 de dano por impacto e pode esmagar embarcações inteiras. Seu ataque com a mordida causa 4d10 de dano. **Habilidade especial**: **Tentáculos Gigantes** – O Kraken usa tentáculos enormes para agarrar e esmagar os inimigos, causando dano severo. **Fraqueza**: Vulnerável a magia de área poderosa e ataques de longe. **Como usar contra o jogador**: O Kraken pode ser uma enorme ameaça, exigindo que os jogadores escolham entre lutar ou tentar escapar da água, onde ele é mais forte.\n\n**Vida**: 130 HP\n**Ataques**: 1) Tentáculo Arrebatador (5d10) | 2) Prensagem Abissal (5d12) | 3) Mordida do Abismo (5d12)",
+            "hp": 130,
+            "poder": 13,
+            "ataques": [
+                {"nome": "Tentáculo Arrebatador", "dano": "5d10"},
+                {"nome": "Prensagem Abissal", "dano": "5d12"},
+                {"nome": "Mordida do Abismo", "dano": "5d12"}
+            ]
+        }
+    ],
+    "4": [
+    {
+      "item": "Dragão Negro",
+      "descricao": "Um dragão negro, especializado em veneno e corrupção. Seu sopro venenoso causa 5d10 de dano. Suas garras e mordidas causam 3d8 e 4d6 de dano, respectivamente. **Habilidade especial**: **Sopro Venenoso** - O dragão pode usar seu sopro venenoso, que afeta uma área e causa 5d10 de dano de veneno. **Fraqueza**: Vulnerável a ataques de radiante e magia de gelo. **Como usar contra o jogador**: Use o dragão negro para criar um combate desesperador, onde o jogador tem que lidar com a área de efeito do sopro e a toxicidade do veneno. Ele pode tentar ficar distante ou usar magias que bloqueiem ou neutralizem o veneno.\n\n**Vida**: 150 HP\n**Ataques**: 1) Sopro Venenoso Letal (6d12) | 2) Garrada Tóxica (5d12) | 3) Mordida Corrosiva (6d12)",
+      "hp": 150,
+      "poder": 14,
+      "ataques": [
+        {"nome": "Sopro Venenoso Letal", "dano": "6d12"},
+        {"nome": "Garrada Tóxica", "dano": "5d12"},
+        {"nome": "Mordida Corrosiva", "dano": "6d12"}
+      ]
+    },
+    {
+      "item": "Devorador de Almas",
+      "descricao": "Um devorador de almas, uma entidade cósmica que drena a essência dos vivos. Seus ataques psíquicos causam 4d6 de dano, e ele pode drenar vitalidade com um toque, causando 4d8 de dano adicional. **Habilidade especial**: **Toque da Morte** - O devorador de almas pode drenar a energia vital de um alvo, causando 4d8 de dano e enfraquecendo suas ações. **Fraqueza**: O devorador é vulnerável a ataques radiante e feitiços de purificação. **Como usar contra o jogador**: O devorador pode ser um inimigo aterrador que usa o medo e o controle mental contra os jogadores. Ele pode drenar a força dos jogadores enquanto tenta enfraquecê-los mentalmente, criando um duelo psicológico.\n\n**Vida**: 140 HP\n**Ataques**: 1) Drenagem Psíquica (5d12) | 2) Toque Mortal (6d12) | 3) Grito da Perdição (6d10)",
+      "hp": 140,
+      "poder": 13,
+      "ataques": [
+        {"nome": "Drenagem Psíquica", "dano": "5d12"},
+        {"nome": "Toque Mortal", "dano": "6d12"},
+        {"nome": "Grito da Perdição", "dano": "6d10"}
+      ]
+    },
+    {
+      "item": "Tyrannosaurus Rex",
+      "descricao": "Um tiranossauro gigante, com dentes afiados e uma força bruta imensurável. Seus ataques com mordida e cauda causam 4d12 de dano, esmagando tudo em seu caminho. **Habilidade especial**: **Força Bruta** - O T-Rex pode realizar ataques massivos, destruindo obstáculos e causando danos em área. **Fraqueza**: Vulnerável a ataques mágicos rápidos, como flechas encantadas ou magias que causam dano a grandes criaturas. **Como usar contra o jogador**: O T-Rex é uma ameaça física massiva, forçando os jogadores a usarem táticas rápidas ou a usarem o terreno a seu favor para evitar seus ataques devastadores.\n\n**Vida**: 160 HP\n**Ataques**: 1) Mordida Esmagadora (7d12) | 2) Investida Destrutiva (6d12) | 3) Varredura de Cauda (6d12)",
+      "hp": 160,
+      "poder": 15,
+      "ataques": [
+        {"nome": "Mordida Esmagadora", "dano": "7d12"},
+        {"nome": "Investida Destrutiva", "dano": "6d12"},
+        {"nome": "Varredura de Cauda", "dano": "6d12"}
+      ]
+    },
+    {
+      "item": "Dragão de Prata",
+      "descricao": "Um dragão de prata, com poder de gelo e habilidades mágicas. Seu sopro de gelo causa 4d10 de dano. Suas garras e mordida causam 3d8 e 4d6 de dano, respectivamente. **Habilidade especial**: **Sopro de Gelo** - O dragão pode exalar um sopro de gelo que causa 4d10 de dano, congelando tudo na área. **Fraqueza**: Vulnerável a ataques de fogo intenso e magia de calor. **Como usar contra o jogador**: O dragão de prata pode ser usado para desafios em ambientes frios ou áreas onde o sopro de gelo cria perigos adicionais, como congelar o terreno ou limitar o movimento dos jogadores.\n\n**Vida**: 145 HP\n**Ataques**: 1) Sopro de Gelo Ancestral (6d12) | 2) Garrada Congelante (5d12) | 3) Mordida Gélida (6d12)",
+      "hp": 145,
+      "poder": 14,
+      "ataques": [
+        {"nome": "Sopro de Gelo Ancestral", "dano": "6d12"},
+        {"nome": "Garrada Congelante", "dano": "5d12"},
+        {"nome": "Mordida Gélida", "dano": "6d12"}
+      ]
+    },
+    {
+      "item": "Baalzebul (Príncipe dos Demônios)",
+      "descricao": "O príncipe dos demônios, com controle sobre as pragas e força destrutiva. Seus ataques causam 4d8 de dano de necrose, e ele pode lançar rajadas de ácido e fogo, causando 5d6 de dano adicional. **Habilidade especial**: **Controle das Pragas** - Baalzebul pode invocar hordas de pragas, como ratos e insetos, para atacar os jogadores e desestabilizar o campo de batalha. **Fraqueza**: Vulnerável a ataques sagrados e magias de purificação. **Como usar contra o jogador**: Baalzebul é um inimigo ideal para campanhas onde os jogadores enfrentam hordas ou o caos. Use-o para manipular o ambiente e forçar os jogadores a se concentrarem em mais de uma ameaça.\n\n**Vida**: 155 HP\n**Ataques**: 1) Toque Pestilente (6d12) | 2) Rajada Ácida (6d12) | 3) Chama Infernal (7d12)",
+      "hp": 155,
+      "poder": 15,
+      "ataques": [
+        {"nome": "Toque Pestilente", "dano": "6d12"},
+        {"nome": "Rajada Ácida", "dano": "6d12"},
+        {"nome": "Chama Infernal", "dano": "7d12"}
+      ]
+    }
+  ],
+  "5": [
+    {
+      "item": "Tiamat",
+      "descricao": "Tiamat, a rainha dos dragões, com cinco cabeças e diferentes tipos de sopro. Cada cabeça tem um sopro diferente: fogo (6d10), gelo (6d10), veneno (6d10), raio (6d10), e ácido (6d10). Seus ataques físicos com mordida causam 5d10 de dano. **Habilidade especial**: **Sopros Elementares** - Tiamat pode usar um sopro de cada uma das suas cabeças, cada um com um efeito devastador e dano de 6d10. **Fraqueza**: Tiamat é vulnerável a ataques mágicos combinados, que podem enfraquecer suas defesas. **Como usar contra o jogador**: Tiamat é uma ameaça épica, ideal para batalhas de grandes proporções, onde os jogadores precisam usar sua inteligência para se proteger de diferentes tipos de ataques elementares enquanto tentam atingir as várias cabeças.\n\n**Vida**: 200 HP\n**Ataques**: 1) Sopro Elemental Múltiplo (8d12) | 2) Mordida das Cinco Cabeças (8d12) | 3) Investida Devastadora (8d12)",
+      "hp": 200,
+      "poder": 18,
+      "ataques": [
+        {"nome": "Sopro Elemental Múltiplo", "dano": "8d12"},
+        {"nome": "Mordida das Cinco Cabeças", "dano": "8d12"},
+        {"nome": "Investida Devastadora", "dano": "8d12"}
+      ]
+    },
+    {
+      "item": "Aboleth",
+      "descricao": "Um aboleth, uma criatura cósmica de tentáculos. Seus ataques psíquicos causam 5d6 de dano, e seu toque tóxico causa 5d8 de dano adicional. Ele também pode controlar as mentes dos jogadores. **Habilidade especial**: **Controle Mental** - O aboleth pode assumir o controle da mente de uma criatura, fazendo com que ela aja contra seus aliados. **Fraqueza**: O aboleth é vulnerável a ataques de água salgada e magia de purificação mental. **Como usar contra o jogador**: O aboleth é uma ameaça psíquica que pode virar a batalha a seu favor, manipulando os jogadores e forçando-os a lutar contra seus próprios aliados.\n\n**Vida**: 190 HP\n**Ataques**: 1) Toque Psíquico Devastador (8d12) | 2) Controle Mental (7d12) | 3) Lança Tentáculo (8d12)",
+      "hp": 190,
+      "poder": 17,
+      "ataques": [
+        {"nome": "Toque Psíquico Devastador", "dano": "8d12"},
+        {"nome": "Controle Mental", "dano": "7d12"},
+        {"nome": "Lança Tentáculo", "dano": "8d12"}
+      ]
+    },
+    {
+      "item": "Demônio Primordial",
+      "descricao": "Um demônio primordial de poder incomensurável. Seus ataques físicos causam 6d6 de dano, e ele pode lançar magias infernais, causando 5d10 de dano de fogo e necrose. **Habilidade especial**: **Magias Infernais** - O demônio pode lançar magias poderosas de fogo e necrose, causando dano massivo a todos no campo de batalha. **Fraqueza**: Vulnerável a ataques de luz intensa e magias de purificação. **Como usar contra o jogador**: O demônio primordial pode ser usado como um final de campanha, onde ele tem uma grande resistência e força, mas os jogadores podem encontrar formas de enfraquecê-lo com feitiços de purificação ou magia sagrada.\n\n**Vida**: 210 HP\n**Ataques**: 1) Punho Infernal Primordial (8d12) | 2) Magia Infernal Devastadora (8d12) | 3) Explosão de Necrose (9d12)",
+      "hp": 210,
+      "poder": 19,
+      "ataques": [
+        {"nome": "Punho Infernal Primordial", "dano": "8d12"},
+        {"nome": "Magia Infernal Devastadora", "dano": "8d12"},
+        {"nome": "Explosão de Necrose", "dano": "9d12"}
+      ]
+    },
+    {
+      "item": "Leviatã",
+      "descricao": "O leviatã, uma monstruosidade marinha colossal. Seus tentáculos esmagam tudo em seu caminho, causando 5d12 de dano. Seu ataque com mordida causa 6d10 de dano. **Habilidade especial**: **Tentáculos Gigantes** - O leviatã pode usar seus tentáculos para atacar múltiplos inimigos ao mesmo tempo, causando 5d12 de dano por impacto. **Fraqueza**: Vulnerável a ataques mágicos aéreos e feitiços de gelo. **Como usar contra o jogador**: O leviatã é uma criatura formidável em combate aquático, mas os jogadores podem usar magias de gelo ou evitar suas investidas com combate a distância.\n\n**Vida**: 220 HP\n**Ataques**: 1) Prensagem de Tentáculos Abissais (9d12) | 2) Mordida do Abismo Eterno (9d12) | 3) Vórtice Destruidor (8d12)",
+      "hp": 220,
+      "poder": 20,
+      "ataques": [
+        {"nome": "Prensagem de Tentáculos Abissais", "dano": "9d12"},
+        {"nome": "Mordida do Abismo Eterno", "dano": "9d12"},
+        {"nome": "Vórtice Destruidor", "dano": "8d12"}
+      ]
+    },
+    {
+      "item": "Deus da Morte",
+      "descricao": "O próprio deus da morte, com habilidades necromânticas poderosas. Seus ataques psíquicos causam 6d8 de dano, e sua aura pode drenar 5d12 de vida de seus inimigos. **Habilidade especial**: **Aura da Morte** - O deus da morte pode invocar uma aura necrosada ao seu redor, drenando a vida de qualquer inimigo em sua proximidade, causando 5d12 de dano a cada turno. **Fraqueza**: Vulnerável a ataques de luz e magias de purificação. **Como usar contra o jogador**: O deus da morte pode ser um inimigo poderoso em campanhas sombrias, onde sua presença ameaça todo o equilíbrio da vida. Use-o para criar um desafio final em que os jogadores devem reunir forças para enfrentá-lo.\n\n**Vida**: 230 HP\n**Ataques**: 1) Aura Necrosada Eterna (9d12) | 2) Toque da Morte Suprema (9d12) | 3) Grito Cataclísmo da Morte (10d12)",
+      "hp": 230,
+      "poder": 20,
+      "ataques": [
+        {"nome": "Aura Necrosada Eterna", "dano": "9d12"},
+        {"nome": "Toque da Morte Suprema", "dano": "9d12"},
+        {"nome": "Grito Cataclísmo da Morte", "dano": "10d12"}
+      ]
+    }
+  ],
+  "6": [
+    {
+      "item": "Cthulhu",
+      "descricao": "Cthulhu, o grande deus alienígena, cuja presença pode causar grande terror. Ele é uma ameaça psíquica e física de alto nível, mas não precisa ser imbatível desde o início. Seu ataque psíquico causa 8d10 de dano. Ele pode também afetar a mente dos jogadores, fazendo-os agir contra seus próprios aliados por um turno. **Habilidade especial**: **Toque da Loucura** – Cthulhu pode fazer com que os jogadores percam o controle por um turno, afetando sua habilidade de agir normalmente. **Fraqueza**: Embora poderosíssimo, Cthulhu é vulnerável a artefatos mágicos de contenção ou rituais de purificação mental, o que dá aos jogadores uma chance de enfraquecê-lo. **Como usar contra o jogador**: Use Cthulhu como uma presença distante ou uma ameaça crescente. Ao invés de combatê-lo diretamente, os jogadores podem precisar enfrentar os efeitos de sua presença em suas mentes enquanto lidam com os cultistas e seguidores do deus alienígena.\n\n**Vida**: 300 HP\n**Ataques**: 1) Toque da Loucura Cósmica (10d20) | 2) Grito Psíquico Alienígena (10d20) | 3) Tentáculo do Abismo (10d20)",
+      "hp": 300,
+      "poder": 22,
+      "ataques": [
+        {"nome": "Toque da Loucura Cósmica", "dano": "10d20"},
+        {"nome": "Grito Psíquico Alienígena", "dano": "10d20"},
+        {"nome": "Tentáculo do Abismo", "dano": "10d20"}
+      ]
+    },
+    {
+      "item": "O Grande Dragão Vermelho",
+      "descricao": "O grande dragão vermelho, uma força formidável com sua enorme fúria. Seu sopro de fogo causa 6d10 de dano, e suas garras e mordidas causam 5d6 e 6d8 de dano, respectivamente. **Habilidade especial**: **Sopro de Fogo** – O dragão pode exalar uma rajada de fogo que causa dano em área de 6d10. **Fraqueza**: Vulnerável a ataques mágicos com gelo ou água, que podem reduzir a intensidade do sopro de fogo. **Como usar contra o jogador**: O dragão vermelho deve ser um grande desafio, mas não impossível. Use-o em um cenário de combate onde o terreno e o posicionamento dos jogadores são cruciais. Ele pode ser uma presença aterradora em uma masmorra ou um desafio épico no ar.\n\n**Vida**: 280 HP\n**Ataques**: 1) Sopro de Fogo Apocalíptico (10d20) | 2) Garrada Incandescente (10d20) | 3) Mordida Ardente do Inferno (10d20)",
+      "hp": 280,
+      "poder": 21,
+      "ataques": [
+        {"nome": "Sopro de Fogo Apocalíptico", "dano": "10d20"},
+        {"nome": "Garrada Incandescente", "dano": "10d20"},
+        {"nome": "Mordida Ardente do Inferno", "dano": "10d20"}
+      ]
+    },
+    {
+      "item": "Deus da Morte",
+      "descricao": "O deus da morte, com controle sobre os mortos e poder necromântico. Seus ataques psíquicos causam 7d8 de dano, e sua aura de morte pode drenar até 6d10 de vida de todos ao seu redor. **Habilidade especial**: **Aura de Desolação** – A cada turno em combate, o deus da morte drena a energia vital de todos os inimigos próximos, causando 6d10 de dano. **Fraqueza**: Vulnerável a magias de luz e purificação, que podem diminuir o efeito de sua aura. **Como usar contra o jogador**: Ao invés de ser o grande inimigo final, use o deus da morte como uma presença crescente. Ele pode aparecer como um líder de um culto ou em uma masmorra escura, e os jogadores devem impedir que sua influência se espalhe antes de enfrentá-lo diretamente.\n\n**Vida**: 290 HP\n**Ataques**: 1) Aura de Morte Eterna (10d20) | 2) Toque da Perdição Suprema (10d20) | 3) Grito Cataclismo Universal (11d20)",
+      "hp": 290,
+      "poder": 21,
+      "ataques": [
+        {"nome": "Aura de Morte Eterna", "dano": "10d20"},
+        {"nome": "Toque da Perdição Suprema", "dano": "10d20"},
+        {"nome": "Grito Cataclismo Universal", "dano": "11d20"}
+      ]
+    },
+    {
+      "item": "Entidade Cósmica do Caos",
+      "descricao": "Uma entidade cósmica de pura destruição e caos. Sua presença distorce o espaço-tempo, e seus ataques podem causar 8d10 de dano, mas são imprevisíveis. Ela pode manipular a realidade, fazendo com que ataques se voltem contra os jogadores. **Habilidade especial**: **Distorção da Realidade** – A cada vez que a entidade ataca, ela pode alterar a forma como o dano é causado, trocando dano físico por dano psíquico ou vice-versa. **Fraqueza**: Embora imensamente poderosa, a entidade é limitada ao seu ponto de origem. Se os jogadores conseguirem encontrar seu ponto fraco ou selar a fonte de sua energia cósmica, a entidade se enfraquecerá consideravelmente. **Como usar contra o jogador**: A entidade não precisa ser derrotada imediatamente. Ela pode ser uma ameaça contínua, com os jogadores tentando desfazer os danos que ela causa ao mundo enquanto lidam com seus seguidores. Um confronto direto com ela deve ser uma luta épica, mas não destrutiva.\n\n**Vida**: 310 HP\n**Ataques**: 1) Distorção Cósmica (10d20) | 2) Ondulação Dimensional (10d20) | 3) Colapso da Realidade (11d20)",
+      "hp": 310,
+      "poder": 23,
+      "ataques": [
+        {"nome": "Distorção Cósmica", "dano": "10d20"},
+        {"nome": "Ondulação Dimensional", "dano": "10d20"},
+        {"nome": "Colapso da Realidade", "dano": "11d20"}
+      ]
+    },
+    {
+      "item": "O Último Titã",
+      "descricao": "O último titã, uma criatura colossal com força ilimitada. Seus ataques físicos causam 10d12 de dano. Ele pode esmagar grandes áreas e criar terremotos com um único movimento. **Habilidade especial**: **Força Imensurável** – O titã pode esmagar qualquer coisa em seu caminho com seus poderosos golpes. **Fraqueza**: O titã é lento e vulnerável a ataques mágicos de longo alcance. Embora sua resistência física seja imensa, suas defesas contra magias poderosas são mais fracas. **Como usar contra o jogador**: O titã pode ser usado como um desafio onde o foco não é derrotá-lo diretamente, mas encontrar formas de restringir seus movimentos ou atacar pontos fracos em sua defesa. Em vez de ser uma batalha de frente, os jogadores podem tentar escapar, desativar mecanismos que o mantenham em movimento ou atacar suas fraquezas.\n\n**Vida**: 320 HP\n**Ataques**: 1) Punho Colossal do Titã (11d20) | 2) Investida Cataclísmica (11d20) | 3) Soco Devastador do Universo (12d20)",
+      "hp": 320,
+      "poder": 24,
+      "ataques": [
+        {"nome": "Punho Colossal do Titã", "dano": "11d20"},
+        {"nome": "Investida Cataclísmica", "dano": "11d20"},
+        {"nome": "Soco Devastador do Universo", "dano": "12d20"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+    "1": [
+        {
+            "item": "Uma janela se abre sozinha",
+            "descricao": "De repente, uma janela da taverna se abre com um estrondo, deixando o vento entrar."
+        },
+        {
+            "item": "Uma chaleira começa a ferver",
+            "descricao": "No meio da conversa, uma chaleira começa a ferver sozinha, provocando uma grande confusão."
+        },
+        {
+            "item": "Chuva repentina",
+            "descricao": "Uma chuva começa a cair de maneira inesperada, molhando todos ao redor em segundos."
+        },
+        {
+            "item": "Luz inesperada",
+            "descricao": "Uma luz intensa brilha do nada, cegando temporariamente todos ao redor."
+        },
+        {
+            "item": "Uma pedra rola do nada",
+            "descricao": "Uma pedra grande rola sozinha de uma encosta, quase atingindo um dos aventureiros."
+        },
+        {
+            "item": "Alguém grita ao longe",
+            "descricao": "De repente, um grito desesperado é ouvido ao longe, causando um alvoroço entre o grupo."
+        },
+        {
+            "item": "Passos ecoando",
+            "descricao": "Passos rápidos e pesados ecoam nas paredes da taverna, mas ninguém pode ver de onde vêm."
+        },
+        {
+            "item": "Uma porta se fecha sozinha",
+            "descricao": "Sem explicação, uma porta se fecha abruptamente, trancando um dos aventureiros para fora."
+        },
+        {
+            "item": "Sussurros inexplicáveis",
+            "descricao": "Sussurros misteriosos começam a ecoar nos ouvidos dos personagens, sem origem visível."
+        },
+        {
+            "item": "Um pássaro voa dentro do local",
+            "descricao": "Um pássaro entra no local voando rapidamente, causando um pouco de caos e confusão."
+        }
+    ],
+    "2": [
+        {
+            "item": "Um baú desaparece",
+            "descricao": "Um baú de tesouro que estava em uma sala desaparece repentinamente, deixando todos perplexos."
+        },
+        {
+            "item": "Rato gigante aparece",
+            "descricao": "Um rato gigante corre pelas ruas, causando pânico e fazendo todos se esconderem."
+        },
+        {
+            "item": "Trovoada no céu",
+            "descricao": "O céu escurece repentinamente, e uma grande trovoada começa a causar estragos por toda a área."
+        },
+        {
+            "item": "Uma poça de ácido aparece",
+            "descricao": "Uma grande poça de ácido aparece no chão, começando a corroer tudo ao redor."
+        },
+        {
+            "item": "Uma rocha gigante cai",
+            "descricao": "Uma rocha gigante cai do céu, quebrando uma parte do telhado e causando grande alvoroço."
+        },
+        {
+            "item": "Terreno começa a tremer",
+            "descricao": "O solo começa a tremer fortemente, causando um pequeno terremoto na área."
+        },
+        {
+            "item": "Uma luz misteriosa surge",
+            "descricao": "Uma luz azul estranha surge no horizonte, começando a se mover na direção do grupo."
+        },
+        {
+            "item": "Portas começam a se fechar sozinhas",
+            "descricao": "As portas começam a se fechar e trancar sozinhas, criando um labirinto de caminhos bloqueados."
+        },
+        {
+            "item": "Estrondo vindo do subterrâneo",
+            "descricao": "Um estrondo ensurdecedor vem do subterrâneo, fazendo todos no local ficarem assustados."
+        },
+        {
+            "item": "Açúcar vira sal",
+            "descricao": "Tudo o que é açúcar nas proximidades se transforma em sal de maneira mágica."
+        }
+    ],
+    "3": [
+        {
+            "item": "Tempestade mágica de energia",
+            "descricao": "Uma tempestade de pura energia mágica começa a se formar, ameaçando destruir tudo em seu caminho."
+        },
+        {
+            "item": "Feitiço de invisibilidade falha",
+            "descricao": "Um feitiço de invisibilidade falha, fazendo o mago brilhar com uma luz visível que todos podem ver."
+        },
+        {
+            "item": "Zumbis começam a surgir",
+            "descricao": "Zumbis começam a emergir do solo, arrastando-se lentamente em direção ao grupo."
+        },
+        {
+            "item": "A terra começa a se abrir",
+            "descricao": "O chão começa a se abrir, criando grandes rachaduras por onde os monstros podem emergir."
+        },
+        {
+            "item": "Vórtice mágico aparece",
+            "descricao": "Um vórtice mágico aparece do nada, sugando tudo ao seu redor e causando pânico."
+        },
+        {
+            "item": "Ilusão em massa",
+            "descricao": "Uma ilusão em massa faz com que todos vejam monstros e criaturas aterrorizantes em toda a cidade."
+        },
+        {
+            "item": "Tempestade de fogo",
+            "descricao": "Uma tempestade de chamas começa a cair do céu, causando grandes danos à área ao redor."
+        },
+        {
+            "item": "Ataque de um dragão",
+            "descricao": "Um dragão aterrador desce dos céus, soltando uma rajada de fogo em tudo ao seu alcance."
+        },
+        {
+            "item": "Feitiço de controle mental",
+            "descricao": "Um feitiço de controle mental atinge todos, fazendo com que lutem entre si."
+        },
+        {
+            "item": "Portal dimensional abre",
+            "descricao": "Um portal dimensional se abre, liberando criaturas de outros planos de existência."
+        }
+    ],
+    "4": [
+        {
+            "item": "Meteoro cai do céu",
+            "descricao": "Um meteoro cai do céu, destruindo uma parte significativa da cidade e deixando crateras enormes."
+        },
+        {
+            "item": "Terremoto destruidor",
+            "descricao": "Um terremoto massivo destrói edifícios e cria grandes fendas no solo."
+        },
+        {
+            "item": "Cidade invadida por criaturas alienígenas",
+            "descricao": "Criaturas alienígenas surgem do portal, destruindo tudo e todos ao seu redor."
+        },
+        {
+            "item": "Vórtice de energia absorve a magia",
+            "descricao": "Um vórtice mágico começa a absorver toda a magia da região, deixando os magos impotentes."
+        },
+        {
+            "item": "Aparição de um Deus maligno",
+            "descricao": "Aparições de um Deus maligno começam a assombrar os habitantes da cidade, corrompendo tudo ao seu redor."
+        },
+        {
+            "item": "Cidade completamente destruída por fogo",
+            "descricao": "A cidade inteira é consumida por chamas infernais, deixando apenas ruínas para trás."
+        },
+        {
+            "item": "Apocalipse causado por uma praga",
+            "descricao": "Uma praga começa a se espalhar rapidamente, matando todos os habitantes e transformando-os em mortos-vivos."
+        },
+        {
+            "item": "Tempestade de meteoros destrói tudo",
+            "descricao": "Uma tempestade de meteoros destrói as cidades, matando todos ao redor."
+        },
+        {
+            "item": "Destruição do próprio tecido da realidade",
+            "descricao": "A realidade começa a se fragmentar, com espaços distorcidos e criaturas de outras dimensões invadindo."
+        },
+        {
+            "item": "Desaparecimento da magia",
+            "descricao": "A magia começa a desaparecer do mundo, deixando os magos e feiticeiros impotentes."
+        }
+    ],
+    "5": [
+        {
+            "item": "Ruptura dimensional catastrófica",
+            "descricao": "Uma enorme ruptura dimensional se abre no céu, liberando forças caóticas que começam a destruir tudo ao redor, desintegrando a realidade."
+        },
+        {
+            "item": "Tempestade de sangue",
+            "descricao": "Uma tempestade de sangue começa a cair do céu, contaminando a terra e criando uma atmosfera de desespero e pavor entre os habitantes."
+        },
+        {
+            "item": "O retorno dos deuses antigos",
+            "descricao": "Os deuses antigos, que haviam sido banidos, retornam ao mundo, trazendo caos, destruição e loucura em seu rastro, virando o mundo de cabeça para baixo."
+        },
+        {
+            "item": "Enorme serpente celestial ameaça a cidade",
+            "descricao": "Uma gigantesca serpente celestial aparece no céu, com intenções desconhecidas, ameaçando destruir a cidade com seu olhar venenoso e poderoso."
+        },
+        {
+            "item": "Exército de mortos-vivos invadindo o mundo",
+            "descricao": "Uma horda de mortos-vivos emerge dos túmulos, com tamanha força e número que começa a invadir as cidades e reinos, colocando toda a civilização em risco."
+        },
+        {
+            "item": "Colapso do tecido da realidade",
+            "descricao": "O próprio tecido da realidade começa a se desfazer, criando distorções no tempo e espaço, fazendo com que eventos se repitam e criaturas de outras dimensões apareçam."
+        },
+        {
+            "item": "Magos enlouquecem ao tentar controlar o caos",
+            "descricao": "Magos poderosos tentam controlar a onda de caos que se espalha, mas acabam enlouquecendo e causando destruição ao redor, distorcendo a magia."
+        },
+        {
+            "item": "Portal para o inferno se abre",
+            "descricao": "Um portal infernal se abre no coração da cidade, liberando demônios e criaturas das profundezas, prontos para destruir tudo o que tocam."
+        },
+        {
+            "item": "Desaparecimento da luz do sol",
+            "descricao": "O sol desaparece do céu, deixando o mundo mergulhado em uma escuridão eterna, onde criaturas da noite dominam e a vida se torna insuportável."
+        },
+        {
+            "item": "Cometa caindo em direção ao mundo",
+            "descricao": "Um cometa colossal se aproxima rapidamente do planeta, ameaçando destruir toda a vida com sua colisão devastadora."
+        }
+    ],
+    "6": [
+        {
+            "item": "Destruição total do mundo",
+            "descricao": "O mundo começa a se desintegrar, com toda a vida, estruturas e até mesmo o tempo sendo dilacerados por uma força cósmica desconhecida, levando à destruição total do universo."
+        },
+        {
+            "item": "Apocalipse cósmico",
+            "descricao": "O tecido do espaço-tempo se rasga, e uma onda de destruição cósmica varre todo o planeta, obliterando continentes, civilizações e tudo o que existe."
+        },
+        {
+            "item": "Um deus maligno se materializa",
+            "descricao": "Um deus maligno materializa-se fisicamente no mundo, trazendo com ele destruição total e a subjugação de todas as criaturas vivas."
+        },
+        {
+            "item": "Ameaça de extinção da raça humana",
+            "descricao": "Uma maldição antiga faz com que todos os humanos no mundo percam suas habilidades e inteligências, levando a uma extinção iminente de toda a espécie humana."
+        },
+        {
+            "item": "Tempestade de meteoros destrói o planeta",
+            "descricao": "Uma chuva de meteoros gigantescos começa a cair do espaço, destruindo cidades, oceanos e todas as formas de vida no planeta, deixando apenas um cenário pós-apocalíptico."
+        },
+        {
+            "item": "Vingança dos deuses e criaturas imortais",
+            "descricao": "Os deuses e seres imortais que haviam sido esquecidos ou banidos retornam com sede de vingança, trazendo cataclismos e aniquilando qualquer resistência."
+        },
+        {
+            "item": "O colapso do plano astral",
+            "descricao": "O plano astral colapsa, fazendo com que as leis da física e da realidade deixem de existir, causando destruição e desorientação nos seres vivos."
+        },
+        {
+            "item": "O fim do tempo e da memória",
+            "descricao": "O tempo e a memória das criaturas se tornam distorcidos, fazendo com que todas as ações sejam esquecidas antes que possam ser completadas, condenando a humanidade à perda eterna."
+        },
+        {
+            "item": "O portal final se abre para o caos absoluto",
+            "descricao": "O último portal dimensional se abre, liberando caos absoluto e criaturas apocalípticas que não podem ser detidas, arrastando o mundo inteiro para a destruição."
+        },
+        {
+            "item": "Dissolução de toda a magia e vida",
+            "descricao": "A magia e toda a vida no planeta começam a se dissolver, os corpos se desintegram e o mundo cai em um estado de aniquilação completa e irreversível."
+        }
+    ]
+}

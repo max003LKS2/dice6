@@ -1,0 +1,86 @@
+{
+  "1": [
+    {
+      "item": "Flechas Mágicas",
+      "descricao": "Você entra em uma sala silenciosa, mas ao pisar em uma pedra no chão, uma série de **flechas mágicas** é disparada das paredes. Elas se desintegram antes de atingir o alvo, mas não sem deixar uma marca luminosa que causa **dano radiante**. As flechas mágicas causam 2d6 de dano radiante. **Habilidade especial**: **Marca Luminosa** – Se um jogador for atingido, ele ficará marcado por uma aura brilhante por 3 turnos, fazendo com que outros inimigos possam vê-lo com facilidade. **Fraqueza**: Pode ser desativada com magias de invisibilidade ou ocultação que desativem as marcas."
+    },
+    {
+      "item": "Teia de Fogo",
+      "descricao": "Enquanto você atravessa uma sala aparentemente tranquila, **teias de fogo** se estendem do teto, prontas para se ativar com o peso de qualquer intruso. Se ativada, as teias vão lançar **fogo flamejante** que causa 3d6 de dano em área. **Habilidade especial**: **Explosão de Fogo** – Ao atingir um jogador, uma explosão de fogo se espalha pela sala. **Fraqueza**: O fogo pode ser apagado com água, gelo ou magias de controle de fogo. Os jogadores também podem usar sua agilidade para evitar a armadilha."
+    },
+    {
+      "item": "Túmulo Caindo",
+      "descricao": "Ao abrir um sarcófago em um antigo templo, um grande **túmulo** preso por cordas começa a cair, criando uma pressão crescente. Atrapalha quem estiver perto, esmagando tudo em seu caminho. **Habilidade especial**: **Dano de esmagamento** – Causa 4d6 de dano quando colide com um jogador ou com o chão. **Fraqueza**: Os jogadores podem tentar cortar as cordas ou desviar rapidamente para evitar a pressão. Usar inteligência ou agilidade pode permitir que a armadilha seja desativada a tempo."
+    }
+  ],
+  "2": [
+    {
+      "item": "Sala da Ilusão Mortal",
+      "descricao": "Ao entrar em uma nova sala, tudo parece normal... até que **portas ilusórias** se abrem, revelando **corredores ocultos** cheios de armadilhas de lâminas afiadas. As lâminas caem do teto e giram, causando 2d6 de dano cortante. **Habilidade especial**: **Lâminas Giratórias** – Lâminas giratórias causam **dano contínuo** a quem ficar dentro da área de efeito. **Fraqueza**: A ilusão pode ser dissipada com magias de percepção ou investigação. A chave é perceber que a sala está cheia de ilusões e escapar rapidamente."
+    },
+    {
+      "item": "Explosão de Cristais",
+      "descricao": "O chão da sala está coberto por **cristais brilhantes**, e ao pisar em um deles, uma **explosão** de cristais afiados é disparada. Causa 3d6 de dano cortante e pode cegar temporariamente. **Habilidade especial**: **Cegueira Temporária** – Aqueles atingidos pela explosão perdem 1 turno devido à cegueira causada pelos cristais. **Fraqueza**: Evitar pisar nos cristais pode ser possível com habilidades de **acrobacia** ou **percepção elevada**. Além disso, usar magia de proteção contra projéteis pode ajudar a diminuir o dano."
+    },
+    {
+      "item": "Porta da Destruição",
+      "descricao": "Você encontra uma **porta imensa** com um painel antigo. Se a porta for aberta, uma enorme **rocha esférica** rolará em direção ao intruso, esmagando tudo em seu caminho. Causa 5d6 de dano esmagador. **Habilidade especial**: **Mecanismo de Rolamento** – A rocha pode ser desviada ou destruída com um ataque direto ou magia de destruição. **Fraqueza**: Os jogadores podem tentar encontrar um mecanismo para **bloquear a rocha** ou manipular a porta para evitar a ativação do painel."
+    }
+  ],
+  "3": [
+    {
+      "item": "Lâmina Fantasma",
+      "descricao": "Uma lâmina invisível e **fantasmagórica** aparece de repente enquanto os jogadores tentam atravessar um corredor. Ela atinge o jogador com grande velocidade, causando 3d6 de dano cortante e podendo causar sangramento. **Habilidade especial**: **Sangramento Fantasmagórico** – Causa dano contínuo de 1d4 por turno até ser curado ou estancado. **Fraqueza**: Lâminas fantasmagóricas podem ser bloqueadas com magia de proteção ou habilidades de defesa. Os jogadores também podem tentar desviar se forem rápidos o suficiente."
+    },
+    {
+      "item": "Armadilha de Relâmpagos",
+      "descricao": "Ao abrir um baú antigo, uma **raio de relâmpago** atinge qualquer intruso, causando 5d6 de dano elétrico em uma área ao redor do baú. **Habilidade especial**: **Causa Paralisia** – Quem for atingido pela armadilha pode ficar paralisado por 1d4 turnos. **Fraqueza**: Relâmpagos podem ser desviados com magias de absorção ou os jogadores podem tentar usar **dispositivos de aterramento** ou **escudos condutores** para se proteger."
+    },
+    {
+      "item": "Piso Despencando",
+      "descricao": "Um piso frágil se quebra ao peso dos jogadores, fazendo com que caiam em um poço coberto de **espinhos** afiados e venenosos. Causa 2d8 de dano cortante, e o veneno causa 1d4 de dano por turno. **Habilidade especial**: **Poço de Espinhos** – Quem cair será imobilizado temporariamente, podendo levar a mais danos. **Fraqueza**: Evitar o piso frágil ou usar um feitiço de **flutuação** ou **levitação** pode ajudar a contornar a armadilha."
+    }
+  ],
+  "4": [
+    {
+      "item": "Chuva de Lâminas",
+      "descricao": "Ao pisar em um painel no chão, uma série de **lâminas afiadas** começa a descer do teto em uma chuva mortífera. Causa 4d6 de dano cortante. **Habilidade especial**: **Alcance do Impacto** - As lâminas não afetam apenas a área onde o painel foi ativado, mas também outras áreas da sala, forçando os jogadores a se moverem constantemente. **Fraqueza**: Pode ser desativada se os jogadores conseguirem bloquear o mecanismo ou paralisar o sistema de lâminas com magia de **controle de metais** ou habilidades de **engenharia**. **Como usar contra o jogador**: A sala se torna um ambiente em que os jogadores precisam de **agilidade** e **estratégia** para se mover, evitando o ataque da lâmina enquanto procuram o mecanismo de desativação."
+    },
+    {
+      "item": "Vórtice Temporal",
+      "descricao": "Ao abrir uma porta secreta, um **vórtice temporal** é ativado, causando uma distorção no tempo. Todos os jogadores que entrarem na área são atingidos por **desaceleração** ou **aceleração**. **Habilidade especial**: **Distúrbio Temporal** – Os jogadores podem ser forçados a agir em **turnos alternados** ou a **movimentar-se mais rápido ou mais devagar**. **Fraqueza**: O vórtice é suscetível a magia que manipula o tempo ou protege os efeitos do tempo. **Como usar contra o jogador**: O vórtice cria caos, tornando difícil para os jogadores se reagirem de forma eficaz. Eles precisam usar magia ou habilidades específicas para **restaurar a ordem temporal** ou fugir da distorção."
+    },
+    {
+      "item": "Gás Alucinógeno",
+      "descricao": "Uma sala começa a se encher com **gás alucinógeno** venenoso, forçando os jogadores a enfrentar seus próprios medos ou ilusões. **Habilidade especial**: **Visões Perturbadoras** – O gás causa 2d6 de dano psíquico a cada rodada e pode fazer os jogadores verem **visões** de seus piores pesadelos, afetando sua tomada de decisão. **Fraqueza**: O gás pode ser neutralizado com magias de **proteção psíquica** ou **cura de status**. **Como usar contra o jogador**: Os jogadores devem superar suas próprias **fraquezas mentais** ou confiar em magias de cura para se livrar dos efeitos do gás. As visões podem distrair ou atrapalhar ações, criando uma tensão constante enquanto eles tentam escapar."
+    }
+  ],
+  "5": [
+    {
+      "item": "Espelhos Demoníacos",
+      "descricao": "Você entra em uma sala cheia de **espelhos demoníacos** que refletem mais do que apenas sua aparência. A cada movimento, eles podem invocar uma **cópia sombria** de um jogador. As cópias atacam com **dano igual ao do jogador**. **Habilidade especial**: **Cópias Sombras** – Cada cópia causa 3d6 de dano com as mesmas habilidades do jogador original. **Fraqueza**: As cópias sombrias desaparecem quando o espelho que as invoca é destruído. **Como usar contra o jogador**: Para derrotar a armadilha, os jogadores devem **destruir os espelhos** enquanto enfrentam seus próprios reflexos. Eles precisam agir de forma estratégica, já que cada cópia será um **reflexo exato de suas forças e fraquezas**."
+    },
+    {
+      "item": "Poço de Areia Mágica",
+      "descricao": "Ao pisar em um ponto específico da sala, o **poço de areia mágica** começa a se abrir, puxando os jogadores para dentro. Cada jogador que cair sofre 4d6 de dano por esmagamento. **Habilidade especial**: **Areia Mágica** – A areia não só puxa os jogadores, mas também desorienta, fazendo com que percam 1d4 turnos enquanto tentam sair. **Fraqueza**: O poço de areia pode ser contido usando magias de **terra** ou **telecinese**, ou os jogadores podem tentar escalar as paredes para evitar serem puxados. **Como usar contra o jogador**: O poço cria uma sensação de **desespero** e **urgência**, já que a areia mágica começa a engolir os jogadores, obrigando-os a agir rapidamente para evitar mais danos."
+    },
+    {
+      "item": "Correntes de Sal",
+      "descricao": "Você percebe **correntes de sal** ao redor da sala, formando um círculo mágico. Quando alguém atravessa o círculo, **feitiços de prisão** se ativam, causando 3d8 de dano e prendendo o jogador dentro de um **campo mágico**. **Habilidade especial**: **Prisão de Sal** – O jogador que for aprisionado não pode usar habilidades mágicas ou físicas até que a prisão seja quebrada. **Fraqueza**: O feitiço pode ser quebrado com **magias de dissipação de magia** ou destruindo os **símbolos mágicos** do sal. **Como usar contra o jogador**: A prisão de sal impede a ação dos jogadores e força-os a lutar contra o tempo ou usar estratégias criativas para escapar."
+    }
+  ],
+  "6": [
+    {
+      "item": "Câmara de Desintegração",
+      "descricao": "Você entra em uma câmara e percebe que o chão abaixo começa a **se desintegrar**, formando uma **fenda** que devora qualquer coisa em seu caminho. O dano causado pela fenda é de 5d10 de dano de desintegração. **Habilidade especial**: **Fenda de Desintegração** – A câmara está em constante desintegração, e qualquer coisa que entre na fenda é destruída instantaneamente. **Fraqueza**: Embora poderosa, a fenda pode ser fechada temporariamente com magias de **selamento dimensional** ou habilidades que **restauram a estrutura do ambiente**. **Como usar contra o jogador**: O desafio aqui é o **temor constante** da desintegração, já que os jogadores precisam agir rápido para encontrar uma solução ou ser devorados pela fenda."
+    },
+    {
+      "item": "Relógio de Areia Infernal",
+      "descricao": "Você vê um **relógio de areia infernal** com areia escura que, ao cair, ativa um **campo de energia temporal** ao redor. **Habilidade especial**: **Retorno Temporal** – Quando o relógio atingir a última partícula de areia, todos os jogadores sofrerão 6d6 de dano, e terão seus **turnos reiniciados**, obrigando-os a **repetir suas ações**. **Fraqueza**: Se o relógio for destruído antes que a areia termine de cair, a energia será dissipada. **Como usar contra o jogador**: Os jogadores precisam agir rapidamente e **destruir o relógio** para evitar que o tempo os aprisione em um ciclo contínuo de repetição."
+    },
+    {
+      "item": "Chave de Ouro Fantasmagórica",
+      "descricao": "Você encontra uma **chave dourada fantasmagórica** que, ao ser tocada, ativa uma série de **portas fantasmagóricas** que disparam feixes de **energia psíquica** em todas as direções. Causa 4d8 de dano psíquico e pode **atrapalhar a percepção** dos jogadores. **Habilidade especial**: **Portas do Terror** – Feixes de energia psíquica afetam todos os jogadores, criando ilusões que podem desorientá-los. **Fraqueza**: As portas podem ser desativadas se os jogadores conseguirem **reconhecer a verdadeira chave** ou usar magia de **proteção psíquica**. **Como usar contra o jogador**: A chave de ouro fantasmagórica cria uma atmosfera de **pavor** e **desorientação**, fazendo os jogadores questionarem o que é real e o que é ilusão enquanto tentam se proteger da energia psíquica."
+    }
+  ]
+}

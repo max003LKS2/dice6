@@ -1,0 +1,134 @@
+{
+    "1": [
+        {
+            "item": "Caverna Úmida e Escura",
+            "descricao": "Uma caverna úmida e escura, com estalactites e estalagmites ao redor. O som da água pingando pode ser ouvido ao fundo, e o ar é denso e frio. Há pouca luz, mas algumas pequenas criaturas como morcegos podem ser vistas ao longe. O chão é escorregadio, e o caminho parece se estreitar à medida que você avança."
+        },
+        {
+            "item": "Ruínas Antigas",
+            "descricao": "Você se encontra diante de ruínas antigas, com pedras cobertas de musgo e vegetação. As paredes de pedra são grossas, mas rachadas, e há símbolos enigmáticos gravados em algumas superfícies. O ar está impregnado de uma sensação de abandono, mas não há sinais óbvios de perigo imediato. Pequenos ratos e insetos correm pelas fendas das paredes."
+        },
+        {
+            "item": "Mina Abandonada",
+            "descricao": "Uma mina abandonada, com trilhos enferrujados e vagões de minério quebrados. O som de correntes balançando é perturbador e ecoa pelo lugar. O ambiente é abafado, com algumas passagens estreitas, mas iluminadas por velas antigas, agora quase apagadas. No ar, paira uma sensação de que algo foi deixado para trás muito tempo atrás."
+        },
+        {
+            "item": "Cemitério Esquecido",
+            "descricao": "Um cemitério de pedras antigas e quebradas. As lápides estão quase enterradas pela vegetação densa, e a névoa toma conta do ambiente. O silêncio é absoluto, exceto pelo som suave do vento. No fundo, é possível ver algumas tumbas abertas, e uma sensação de inquietação começa a crescer à medida que você avança."
+        },
+        {
+            "item": "Templo Abandonado",
+            "descricao": "Você entra em um templo abandonado, com colunas quebradas e altares antigos cobertos por poeira. A luz entra pelas janelas quebradas, iluminando parcialmente as imagens sagradas, agora desfiguradas. O lugar exala um cheiro de mofo e uma energia estranha, como se estivesse à espera de algo ou alguém."
+        }
+    ],
+    "2": [
+        {
+            "item": "Caverna de Cristais",
+            "descricao": "A caverna está cheia de cristais de vários tamanhos, emitindo uma luz suave e colorida. O ambiente é quente e abafado, e o som de pedras se movendo pode ser ouvido ao longe. O chão é coberto por uma camada fina de poeira e pequenas pedras soltas. A cada passo, você pode ouvir o eco das suas pisadas, misturado ao som das correntes de ar que passam por fendas no teto."
+        },
+        {
+            "item": "Salas Subterrâneas Esquecidas",
+            "descricao": "Um complexo de salas subterrâneas, com corredores apertados e paredes adornadas com tapeçarias desbotadas e antigas. A iluminação é fraca, vinda de tochas queimadas que mal iluminam os cantos das salas. O cheiro de mofo é forte, e você percebe algumas marcas antigas de batalhas em antigas muralhas de pedra, como se aquele lugar tivesse sido abandonado após um grande conflito."
+        },
+        {
+            "item": "Biblioteca Enfumaçada",
+            "descricao": "Uma biblioteca esquecida, cheia de estantes cobertas de livros empoeirados. O ar está pesado com o cheiro de papel envelhecido e algo levemente queimado. As janelas estão quebradas, permitindo que a luz natural entre em feixes difusos, iluminando os cantos escuros da sala. Livros antigos estão espalhados pelo chão, muitos parecendo ter sido lidos até o fim."
+        },
+        {
+            "item": "Amazônia Subterrânea",
+            "descricao": "Você desce em uma selva subterrânea, onde a vegetação cresce de maneira exuberante e selvagem. Grandes árvores cobrem a área, e plantas carnívoras podem ser vistas em alguns cantos. O som de animais exóticos ecoa no ar, e o terreno está coberto por raízes e musgo espesso. Um calor úmido toma conta do ambiente, e o ar é pesado."
+        },
+        {
+            "item": "Castelo dos Condenados",
+            "descricao": "Um castelo em ruínas, com torres caídas e portas de ferro enferrujadas. O vento passa pelas rachaduras, fazendo um som assobiando que ecoa pela vasta sala do castelo. O lugar tem uma atmosfera sombria, com paredes de pedra e tapeçarias rasgadas. Em alguns corredores, é possível ouvir sussurros distantes e sentir a presença de algo oculto nas sombras."
+        }
+    ],
+    "3": [
+        {
+            "item": "Caverna de Lava",
+            "descricao": "Uma caverna onde rios de lava fluem por canais de pedra. O calor é intenso, e a fumaça cobre a maior parte da visão. O som da lava borbulhando é constante, criando uma sensação de tensão no ar. As paredes estão cobertas de marcas de calor extremo, e o chão é quente ao toque. Você precisa atravessar com cuidado, pois qualquer erro pode significar a queda em uma das correntes de lava."
+        },
+        {
+            "item": "Catacumbas Profundas",
+            "descricao": "Você entra em um labirinto de catacumbas profundas e escuras, com corredores estreitos e um cheiro forte de decomposição. Ossos humanos estão espalhados ao longo das paredes, e a sensação de que está sendo observado é constante. O som de correntes balançando pode ser ouvido, e há uma sensação de que algo está se movendo nas sombras."
+        },
+        {
+            "item": "Ruínas de um Império Antigo",
+            "descricao": "Ruínas de uma grande cidade de um império perdido, com colunas quebradas e monumentos de pedra cobertos de musgo. O silêncio é absoluto, e o vento sopra, fazendo com que as pedras se movam levemente. Há inscrições antigas gravadas nas paredes, e o ar é denso, como se a história do local estivesse esperando ser descoberta."
+        },
+        {
+            "item": "Fortaleza Subterrânea",
+            "descricao": "Uma fortaleza subterrânea construída em pedras negras, com corredores largos e paredes de ferro forjado. O som dos passos ecoa pelos corredores vazios e, em alguns momentos, você sente o peso do silêncio em suas costas. Algumas portas estão trancadas, e há uma sensação de que o local já foi habitado por um exército perdido."
+        },
+        {
+            "item": "Templo dos Deuses Antigos",
+            "descricao": "Um templo de arquitetura imponente, com estátuas gigantes de deuses antigos e símbolos místicos gravados em suas paredes. O lugar é silencioso, mas a energia que emana das paredes é palpável. O piso é coberto de mosaicos coloridos, mas alguns pedaços estão quebrados, revelando a base de pedra e poeira. A sensação de reverência e medo permeia o ambiente."
+        }
+    ],
+    "4": [
+        {
+            "item": "Abismo Profundo",
+            "descricao": "Um abismo profundo, onde as paredes de rocha caem em um vazio sem fim. O som de pedras caindo ecoa ao fundo, e a sensação de que algo está se movendo no escuro é constante. O vento sopra fortemente, criando uma sensação de vertigem, e qualquer movimento brusco pode fazer com que o terreno se desfaça."
+        },
+        {
+            "item": "Câmara do Dragão Ancestral",
+            "descricao": "Uma câmara gigantesca, onde um dragão ancestral repousa em seu leito de ouro e pedras preciosas. O ar está quente, e o som do fogo queimando no fundo é constante. O piso é coberto de cinzas, e a sensação de estar em território proibido é clara. As paredes estão adornadas com desenhos antigos de batalhas entre dragões e heróis."
+        },
+        {
+            "item": "Templo da Perdição",
+            "descricao": "Um templo dedicado a um deus esquecido, com pilares de obsidiana e uma energia negativa que permeia o ambiente. As paredes estão cobertas por runas que brilham com uma luz fraca. O ar é pesado e sufocante, e há um cheiro de podridão. Em alguns lugares, há manchas de sangue antigo que não secam."
+        },
+        {
+            "item": "Cidade Subterrânea dos Elfos Negros",
+            "descricao": "Uma cidade subterrânea habitada por elfos negros, com ruas estreitas e iluminadas por cristais mágicos. As paredes são feitas de uma pedra negra e polida, refletindo a luz suave. O ambiente é sinistro, e a arquitetura imponente dos edifícios dá um tom de mistério e perigo. Sussurros podem ser ouvidos pelos cantos escuros."
+        },
+        {
+            "item": "Caverna de Cristais Malditos",
+            "descricao": "Uma caverna onde cristais mágicos de cores intensas e mutantes estão espalhados por todo o ambiente. Eles emitem uma luz estranha, que distorce a realidade ao redor. A cada passo, você sente uma leve pressão em sua mente, como se os cristais estivessem tentando controlar seus pensamentos."
+        }
+    ],
+    "5": [
+        {
+            "item": "Caverna das Almas Perdidas",
+            "descricao": "Uma caverna profunda onde as almas perdidas de antigos aventureiros ainda ecoam, sussurrando em desespero. O ar é denso, como se estivesse sendo puxado para um vórtice de energia maligna. As pedras estão cobertas de musgo negro, e o som constante de correntes estalando preenche o ambiente. A cada passo, você sente uma presença espectral, como se estivesse sendo vigiado por forças invisíveis."
+        },
+        {
+            "item": "Tumba do Senhor das Sombras",
+            "descricao": "Uma tumba majestosa, construída em pedra negra, cheia de mistérios e armadilhas mortais. As paredes são cobertas por inscrições antigas e símbolos de uma civilização perdida, que adora um deus das trevas. O silêncio é absoluto, quebrado apenas pelos sons de correntes que arranham o chão de mármore. Há uma sensação opressiva de que algo imenso e maligno ainda repousa ali, aguardando para ser despertado."
+        },
+        {
+            "item": "Fortaleza do Fim do Mundo",
+            "descricao": "Uma fortaleza colossal, cujas torres se perdem nas nuvens de tempestades eternas. O vento uiva como lamentos perdidos e o céu está constantemente tingido de um vermelho sangrento. As paredes são reforçadas por magia antiga, quase impossível de atravessar, e criaturas deformadas, alimentadas pela escuridão, patrulham os corredores. O chão é coberto de cinzas, e o eco de passos distantes nunca parece parar."
+        },
+        {
+            "item": "Cavernas da Desolação",
+            "descricao": "Imensas cavernas subterrâneas onde o tempo parece ter parado. O ar é gelado e pesado, com pedaços de rochas flutuando inexplicavelmente no vazio. O som de correntes e gritos distantes é constante. As pedras têm a aparência de ossos quebrados, e em muitos pontos, a escuridão é tão densa que se torna palpável. Há uma sensação de que o próprio espaço está se desintegrando."
+        },
+        {
+            "item": "Labirinto de Cristais Vivos",
+            "descricao": "Um labirinto vasto, feito de cristais gigantescos que pulsão com uma energia própria. Cada passo causa o reflexo de visões distorcidas nas paredes de cristal, e as reflexões das criaturas ao redor distorcem a realidade. O som de zumbidos e vozes delirantes ecoa, como se os cristais estivessem vivos, com vontade própria, atraindo os aventureiros para o fundo do abismo."
+        }
+    ],
+    "6": [
+        {
+            "item": "A Masmorra do Juízo Final",
+            "descricao": "Uma masmorra colossal localizada no coração de um vulcão ativo. O ar é espesso com fumaça e cinzas, e o chão treme a cada passo. Estátuas antigas de deuses esquecidos cercam os corredores, com olhos que parecem seguir os intrusos. Há um eco constante de gritos, como se o local fosse uma prisão eterna para as almas dos condenados. O calor é insuportável e a atmosfera é carregada com a sensação de iminente destruição."
+        },
+        {
+            "item": "Abismo do Rei Demônio",
+            "descricao": "Um abismo sem fundo, onde as paredes de pedra são esculpidas com as faces de antigos reis demoníacos, cujos olhos parecem brilhar com uma luz maligna. O som de correntes e gritos torturados preenche o ambiente. O chão está coberto por uma substância viscosa que gruda e prende os pés. A escuridão é tão profunda que se torna quase física, uma presença que oprime e distorce a mente dos intrusos."
+        },
+        {
+            "item": "Templo do Apocalipse",
+            "descricao": "Um templo desmoronado, onde as paredes estão cobertas por runas antigas que emanam uma energia negra que drena a vida. O céu acima está permanentemente coberto por nuvens de tempestade, com raios caindo a cada instante. As estátuas no interior do templo representam figuras sombrias, seus olhos vazios olhando com desprezo para os visitantes. Há uma sensação de que o tempo neste local está prestes a se romper."
+        },
+        {
+            "item": "A Cripta do Eternamente Vivo",
+            "descricao": "Uma cripta subterrânea onde um ser imortal foi enterrado há milênios. O lugar é envolto por uma névoa densa e perfumada com o cheiro de morte. Ossos empilhados ao longo das paredes criam um cenário macabro. O som do bater de um coração distante pode ser ouvido, como se o morto ainda estivesse vivo. A energia que emana deste local distorce a realidade ao redor, fazendo o tempo parecer se esticar e distorcer."
+        },
+        {
+            "item": "Cidade dos Deuses Caídos",
+            "descricao": "Uma cidade subterrânea onde deuses caídos caminham entre os mortais, desprovidos de poder, mas ainda com sua presença temível. A cidade está cheia de ruínas, com templos caídos e ruas vazias, exceto por sombras que se movem entre os edifícios. Há uma sensação constante de que qualquer um que ali entre se tornará parte de algo muito maior e mais terrível, como uma parte do passado que se recusa a desaparecer."
+        }
+    ]
+}

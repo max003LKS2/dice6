@@ -1,0 +1,222 @@
+{
+  "1": [
+    {
+      "item": "Força Temporária",
+      "descricao": "Você ganha +2 de **força** por 1 hora. Esse bônus aumenta sua capacidade de causar dano em combate e a eficácia de suas ações físicas."
+    },
+    {
+      "item": "Resistência ao Fogo",
+      "descricao": "Você ganha **resistência ao fogo** por 1 hora. Qualquer dano de fogo é reduzido pela metade durante esse período."
+    },
+    {
+      "item": "Visão no Escuro",
+      "descricao": "Você adquire **visão no escuro** por 1 hora. Você pode ver claramente no escuro até 18 metros, como se fosse luz normal."
+    },
+    {
+      "item": "Aumento de Destreza",
+      "descricao": "Sua **destreza** aumenta em +2 por 1 hora. Você se torna mais ágil, melhorando sua capacidade de esquiva e ataques à distância."
+    },
+    {
+      "item": "Velocidade Extra",
+      "descricao": "Sua **velocidade de movimento** aumenta em 10 metros por 1 hora. Isso permite que você se mova mais rapidamente durante o combate ou em fuga."
+    },
+    {
+      "item": "Aura de Proteção",
+      "descricao": "Uma **aura de proteção** envolve você por 10 minutos, dando +2 em todas as **defesas** contra ataques físicos e mágicos."
+    },
+    {
+      "item": "Aumento de Sabedoria",
+      "descricao": "Sua **sabedoria** aumenta em +2 por 1 hora, o que melhora sua percepção e resistência a magias psíquicas e ilusões."
+    },
+    {
+      "item": "Toque Curativo",
+      "descricao": "Você pode curar **2d6 pontos de vida** de um aliado com um simples toque. Isso pode ser feito uma vez dentro de 1 hora."
+    },
+    {
+      "item": "Imunidade a Doenças",
+      "descricao": "Você ganha **imunidade a doenças** e efeitos venenosos por 1 hora. Durante esse tempo, você não pode ser afetado por venenos ou doenças."
+    },
+    {
+      "item": "Senso de Direção",
+      "descricao": "Você adquire **percepção melhorada** para rastrear ou encontrar direções por 1 hora, permitindo que você nunca se perca em masmorras ou terrenos desconhecidos."
+    }
+  ],
+  "2": [
+    {
+      "item": "Aumento de Constituição",
+      "descricao": "Sua **constituição** aumenta em +2 por 1 hora. Você ganha resistência a danos físicos e pode aguentar mais tempo em ambientes adversos."
+    },
+    {
+      "item": "Escudo Mágico",
+      "descricao": "Você cria um **escudo mágico** que absorve 10 pontos de dano durante 10 minutos. O escudo pode ser dissipado antes se sofrer dano suficiente."
+    },
+    {
+      "item": "Passo Fantasma",
+      "descricao": "Você ganha a habilidade de passar **silenciosamente** por 1 hora. Não pode ser detectado por qualquer inimigo em até 10 metros."
+    },
+    {
+      "item": "Vigor Sobrenatural",
+      "descricao": "Você se sente **renovado** e pode usar uma habilidade de **ação extra** durante o seu próximo turno, sem penalidade."
+    },
+    {
+      "item": "Toque de Midas",
+      "descricao": "Tudo o que você toca por 10 minutos se transforma em **ouro sólido** (valor equivalente a 200 peças de ouro). Mas, se usado em combate, o efeito é anulado."
+    },
+    {
+      "item": "Aura de Coragem",
+      "descricao": "Uma **aura de coragem** envolve você e seus aliados, dando vantagem em **testes de resistência** contra medo por 10 minutos."
+    },
+    {
+      "item": "Imunidade a Magias Menores",
+      "descricao": "Você se torna **imune a magias de nível 1 e 2** por 1 hora. Isso inclui feitiços de controle mental, de dano ou de distração."
+    },
+    {
+      "item": "Explosão de Energia",
+      "descricao": "Você pode liberar uma **explosão de energia** que causa 3d6 de dano a todos os inimigos em um raio de 3 metros. Essa habilidade pode ser usada uma vez por descanso longo."
+    },
+    {
+      "item": "Controle do Vento",
+      "descricao": "Você pode controlar o **vento** por 1 hora. Isso pode ser usado para empurrar ou afastar objetos, criar uma área de calma ou até mesmo dificultar o voo de inimigos alados."
+    }
+  ],
+  "3": [
+    {
+      "item": "Visão Aprimorada",
+      "descricao": "Sua **visão** se torna extremamente aguçada. Você pode ver através de objetos opacos, como paredes finas ou neblina, até 6 metros de distância."
+    },
+    {
+      "item": "Força de Titã",
+      "descricao": "Sua **força** aumenta em +4 por 1 hora, permitindo que você tenha a força de um gigante para destruir objetos e inimigos."
+    },
+    {
+      "item": "Voz Enfeitiçante",
+      "descricao": "Sua voz adquire uma **qualidade hipnótica** por 10 minutos. Você pode **encantar** criaturas próximas, fazendo-as acreditar em suas palavras (salvamento de Sabedoria)."
+    },
+    {
+      "item": "Resistência a Magias",
+      "descricao": "Você ganha **resistência a magias** por 1 hora, reduzindo o dano de magias pela metade e aumentando suas chances de resistir a efeitos mágicos."
+    },
+    {
+      "item": "Reflexos Rápidos",
+      "descricao": "Você ganha **agilidade superior** por 1 hora. Isso te dá vantagem em **testes de destreza** para esquivar de ataques e também em ataques à distância."
+    },
+    {
+      "item": "Invocação de Familiar",
+      "descricao": "Você pode invocar um **familiar espiritual** que age como um aliado durante 1 hora. Ele pode ajudar em tarefas simples ou auxiliar em combate."
+    },
+    {
+      "item": "Alma Indomável",
+      "descricao": "Durante 10 minutos, você ganha **vitalidade extra**, curando 2d10 pontos de vida a cada vez que falha em um teste de resistência ou ataque."
+    },
+    {
+      "item": "Fúria Imparável",
+      "descricao": "Você entra em **estado de fúria** por 1 hora, causando **dano extra** em todos os ataques, mas também tomando 1d4 de dano a cada turno após o primeiro."
+    },
+    {
+      "item": "Cura Superior",
+      "descricao": "Você pode curar a si mesmo ou a um aliado para recuperar **4d8 pontos de vida**. Isso pode ser feito uma vez por descanso longo."
+    }
+  ],
+  "4": [
+    {
+      "item": "Aumento de Inteligência",
+      "descricao": "Sua **inteligência** aumenta em +4 por 1 hora, tornando você mais perspicaz em resolver enigmas, decifrar textos antigos e usar feitiços complexos."
+    },
+    {
+      "item": "Campo de Força",
+      "descricao": "Você cria um **campo de força** ao redor de si mesmo ou de um aliado. O campo pode absorver até 20 pontos de dano antes de desaparecer."
+    },
+    {
+      "item": "Transporte Instantâneo",
+      "descricao": "Você pode se teletransportar para qualquer lugar que tenha visto recentemente (até 300 metros) com uma ação bônus. Esse efeito dura até 3 usos."
+    },
+    {
+      "item": "Armadura de Energia",
+      "descricao": "Você ganha uma **armadura de energia** que fornece 15 pontos de **pontos de armadura** temporários, protegendo contra ataques físicos e mágicos."
+    },
+    {
+      "item": "Invocação Elemental",
+      "descricao": "Você pode invocar um **elemental** de fogo, água, terra ou ar, que ficará ao seu lado por 1 hora para ajudar em combate ou tarefas específicas."
+    },
+    {
+      "item": "Controle Mental Avançado",
+      "descricao": "Você adquire a capacidade de **controlar mentes** mais poderosas, influenciando criaturas até 4º nível de desafio. A duração é de 1 hora."
+    },
+    {
+      "item": "Toque de Revitalização",
+      "descricao": "Você pode restaurar **energia vital** a um aliado, curando até 6d8 pontos de vida de um ser que esteja morrendo, revitalizando seu espírito."
+    },
+    {
+      "item": "Passos do Vento",
+      "descricao": "Você ganha a habilidade de **flutuar suavemente** sobre qualquer superfície, sem fazer barulho e sem deixar rastros, por 10 minutos."
+    },
+    {
+      "item": "Escudo Celestial",
+      "descricao": "Você invoca um **escudo celestial** que fornece **imunidade temporária** a dano psíquico e mágico por 10 minutos."
+    }
+  ],
+  "5": [
+    {
+      "item": "Aumento de Carisma",
+      "descricao": "Sua **carisma** aumenta em +6 por 1 hora, permitindo uma melhor influência sobre os outros e aumentando a eficácia de suas magias que envolvem encantamento ou persuasão."
+    },
+    {
+      "item": "Ressurreição Limitada",
+      "descricao": "Você pode **ressuscitar um aliado** que tenha morrido nas últimas 24 horas. A ressurreição deixa o aliado com 1 ponto de vida."
+    },
+    {
+      "item": "Vingança Sombria",
+      "descricao": "Durante 1 hora, cada vez que você for atacado, você pode **responder automaticamente** com um ataque poderoso que causa 5d6 de dano extra."
+    },
+    {
+      "item": "Armadura de Escamas Dracônicas",
+      "descricao": "Você adquire uma **armadura dracônica** que oferece **resistência ao dano** de um tipo elementar (fogo, gelo, etc.) e +4 na **classe de armadura**."
+    },
+    {
+      "item": "Aura de Destruição",
+      "descricao": "Uma aura **destrutiva** envolve você, causando 3d6 de dano de necrose em todos os inimigos ao seu redor a cada turno, por 10 minutos."
+    }
+  ],
+  "6": [
+    {
+      "item": "Ascensão Divina",
+      "descricao": "Você ganha **poder divino** temporário. Sua **força, destreza e constituição** aumentam em +6, e você adquire **imunidade a dano** de 3 tipos de sua escolha (fogo, gelo, elétrico, etc.) por 1 hora."
+    },
+    {
+      "item": "Ressurreição Total",
+      "descricao": "Você pode **ressuscitar todos os aliados** que morreram em combate nas últimas 24 horas. Eles retornam com 50% de seus pontos de vida e ganham **resistência a dano** por 10 minutos."
+    },
+    {
+      "item": "Manifestação Celestial",
+      "descricao": "Você invoca uma **manifestação celestial** que combate ao seu lado por 10 turnos. Ela possui **poderes divinos**, causando 6d10 de dano por ataque e podendo curar você e seus aliados em 3d6 por turno."
+    },
+    {
+      "item": "Tempo Sob Controle",
+      "descricao": "Você pode **congelar o tempo** por 1 minuto. Durante esse tempo, você e seus aliados podem agir livremente enquanto tudo ao redor fica completamente **paralisado**. Após o efeito, você fica exausto e só pode realizar ações básicas por 1 turno."
+    },
+    {
+      "item": "Domínio Elemental",
+      "descricao": "Você se torna **mestre dos elementos**. Você pode **invocar um dos 4 elementos** (fogo, água, terra ou ar) e controlá-lo à sua vontade por 1 hora. Você pode usar este poder para criar **desastres naturais** ou **defesas poderosas**."
+    },
+    {
+      "item": "Invocação de Dragão",
+      "descricao": "Você invoca um **dragão ancestral** para lutar ao seu lado por 1 hora. O dragão pode usar um sopro de **elemento à sua escolha** (fogo, gelo, raio, etc.) que causa 8d10 de dano e pode ser usado a cada 3 turnos."
+    },
+    {
+      "item": "Vingança Implacável",
+      "descricao": "Quando você for atingido por um ataque, você pode usar uma **ação bônus** para revidar com um ataque devastador. O ataque causa **10d12 de dano** ao inimigo e pode ser feito uma vez por descanso longo."
+    },
+    {
+      "item": "Aura da Imortalidade",
+      "descricao": "Você cria uma **aura de imortalidade** que protege você e seus aliados, tornando-os imunes a **dano mortal** por 10 minutos. Durante esse tempo, ninguém pode ser reduzido a 0 pontos de vida, mas ainda pode sofrer dano."
+    },
+    {
+      "item": "Toque da Eternidade",
+      "descricao": "Você ganha a habilidade de **congelar o tempo ao seu redor** por 1 minuto a cada 24 horas. Durante esse tempo, você pode **agir normalmente**, enquanto tudo ao seu redor fica paralisado, exceto criaturas imunes ao tempo."
+    },
+    {
+      "item": "Controle da Mente Universal",
+      "descricao": "Você adquire a habilidade de **controlar as mentes** de **qualquer ser vivo**, incluindo **criaturas poderosas** ou **deuses menores** por 1 hora. Eles seguirão suas ordens enquanto durarem os efeitos, mas suas mentes podem resistir com uma jogada de resistência."
+    }
+  ]
+}

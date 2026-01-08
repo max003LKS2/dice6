@@ -1,0 +1,254 @@
+{
+    "1": [
+        {
+            "item": "Você tropeça em uma raiz",
+            "descricao": "Você está caminhando pela floresta e, de repente, tropeça em uma raiz escondida. Sua ação é interrompida. Como você vai se equilibrar ou evitar cair?"
+        },
+        {
+            "item": "A lâmpada de óleo apaga",
+            "descricao": "Durante a exploração de uma caverna escura, sua lâmpada de óleo se apaga. Você está em total escuridão. Como você vai reacendê-la ou encontrar uma saída?"
+        },
+        {
+            "item": "Você encontra um buraco no chão",
+            "descricao": "Ao caminhar, você dá um passo em falso e cai em um pequeno buraco. Ele não é muito profundo, mas você precisa decidir como sair dele sem se machucar."
+        },
+        {
+            "item": "Uma folha espinhosa gruda em sua roupa",
+            "descricao": "Você passa por um arbusto e uma folha espinhosa se prende em sua roupa. O que você faz para removê-la sem se ferir?"
+        },
+        {
+            "item": "Barulho estranho vindo da floresta",
+            "descricao": "Você ouve um barulho estranho vindo da floresta à sua esquerda. Não parece ser um animal comum. Você investiga ou se afasta?"
+        },
+        {
+            "item": "Você perde a direção em um labirinto",
+            "descricao": "Você está em um labirinto de corredores e acaba se perdendo. Como você vai decidir qual caminho seguir ou encontrar a saída?"
+        },
+        {
+            "item": "Uma folha de papel que caiu do bolso",
+            "descricao": "Enquanto você corre, uma folha de papel cai do seu bolso. Ela parece importante, mas você não tem tempo para pegá-la agora. Vai buscar a folha ou continuar?"
+        },
+        {
+            "item": "Você escorrega em uma pedra escorregadia",
+            "descricao": "Você está cruzando um riacho e escorrega em uma pedra molhada. Você está prestes a cair na água gelada! Como você tenta se segurar?"
+        },
+        {
+            "item": "Você encontra uma pequena criatura",
+            "descricao": "Uma pequena criatura, como um roedor ou inseto, aparece na sua frente. Ela parece estar bloqueando seu caminho. Você tenta afastá-la ou seguir por outro caminho?"
+        },
+        {
+            "item": "O vento começa a aumentar",
+            "descricao": "O vento começa a ficar mais forte enquanto você caminha pelas colinas. Há sinais de uma tempestade se aproximando. Você tenta encontrar abrigo ou continuar sua jornada?"
+        }
+    ],
+    "2": [
+        {
+            "item": "Você é atingido por uma pedra",
+            "descricao": "Uma pedra grande rola de uma colina e acerta você no ombro, causando dor. Aparentemente, foi um acidente, mas você pode ficar mais ferido. Como reage a essa situação?"
+        },
+        {
+            "item": "Você fica preso em uma teia de aranha",
+            "descricao": "Ao caminhar, você se vê preso em uma teia de aranha gigante. Está visivelmente em um local muito perigoso. Como você se solta rapidamente e o que faz em seguida?"
+        },
+        {
+            "item": "Um grupo de goblins surge de repente",
+            "descricao": "De repente, um grupo de goblins aparece do nada, bloqueando o seu caminho. Eles parecem hostis e prontos para atacar. O que você faz para se defender ou fugir?"
+        },
+        {
+            "item": "A ponte quebra sob seu peso",
+            "descricao": "Você está atravessando uma ponte estreita e enfraquecida, e de repente ela começa a se quebrar. Como você vai atravessar ou escapar antes que a ponte desabe completamente?"
+        },
+        {
+            "item": "Você encontra uma fechadura antiga e complicada",
+            "descricao": "Uma porta de ferro antiga à sua frente está trancada por uma fechadura extremamente complexa. Você pode tentar forçá-la ou buscar uma chave. O que você faz?"
+        },
+        {
+            "item": "Você sente a presença de um monstro por perto",
+            "descricao": "Você sente um arrepio na espinha, uma sensação de estar sendo observado. Você olha ao redor, mas não vê nada. Como você investiga a área ou se prepara para o perigo?"
+        },
+        {
+            "item": "Seu mapa está rasgado",
+            "descricao": "Enquanto você tenta se orientar, percebe que seu mapa está rasgado e difícil de ler. Isso torna a navegação muito mais difícil. O que você faz para encontrar a direção correta?"
+        },
+        {
+            "item": "A caverna começa a desmoronar",
+            "descricao": "Enquanto você explora uma caverna, começa a ouvir estalos vindo do teto. De repente, pedras começam a cair ao seu redor. Você precisa escapar rapidamente! Como você faz isso?"
+        },
+        {
+            "item": "Você encontra uma armadilha",
+            "descricao": "Você vê um brilho metálico e percebe que está prestes a pisar em uma armadilha. Ela pode ser uma lâmina afiada ou um mecanismo de pressão. Como você desarma ou evita a armadilha?"
+        },
+        {
+            "item": "Você cai em um buraco profundo",
+            "descricao": "Você cai em um buraco profundo, que parece ser uma armadilha escondida. Não há muito espaço para se mover, e a queda causou alguns danos. Como você vai sair?"
+        }
+    ],
+     "3": [
+        {
+            "item": "Inimigos surtem em uma emboscada",
+            "descricao": "Você e seu grupo são surpreendidos por uma emboscada. Inimigos surgem de todas as direções. Você precisa decidir rapidamente: atacar, se defender ou tentar escapar?"
+        },
+        {
+            "item": "O teto desaba na masmorra",
+            "descricao": "Você está em uma masmorra quando de repente o teto começa a desabar. As pedras caem ao seu redor, criando um cenário de caos. Como você encontra uma forma de escapar ou se proteger?"
+        },
+        {
+            "item": "Você fica sem comida e água",
+            "descricao": "Seu suprimento de comida e água acabou. O deserto ou a floresta selvagem é vasto e inexplorado. Como você vai encontrar comida e água agora?"
+        },
+        {
+            "item": "Uma criatura mística aparece e desafia você",
+            "descricao": "Uma criatura mística e poderosa aparece diante de você, desafiando sua coragem. Ela pede que você escolha entre oferecer um sacrifício ou enfrentar um desafio mortal."
+        },
+        {
+            "item": "Portão mágico que exige uma senha",
+            "descricao": "Você chega a um portão mágico que não pode ser aberto por meios convencionais. Você deve resolver um enigma ou encontrar a senha para prosseguir. Como você resolve esse mistério?"
+        },
+        {
+            "item": "Você é capturado por um inimigo",
+            "descricao": "Enquanto explora um terreno perigoso, você é capturado por um inimigo. Eles te prendem e estão levando você para um local desconhecido. Como você vai escapar dessa situação?"
+        },
+        {
+            "item": "Um amigo está ferido gravemente",
+            "descricao": "Um dos seus aliados foi gravemente ferido. Ele está em um estado crítico e você precisa decidir rapidamente: procurar ajuda ou tentar curá-lo no campo de batalha?"
+        },
+        {
+            "item": "Você perde uma luta importante",
+            "descricao": "Após uma luta difícil, você e seus aliados perdem. Agora, você precisa encontrar uma maneira de recuperar o moral e lutar novamente para alcançar seu objetivo."
+        },
+        {
+            "item": "Você é atingido por uma maldição",
+            "descricao": "Você entra em contato com um artefato amaldiçoado ou é atingido por um feitiço. A maldição começa a afetar sua mente ou corpo. Como você vai remover a maldição ou encontrar uma cura?"
+        },
+        {
+            "item": "Rumo ao abismo",
+            "descricao": "Você se encontra em um precipício à beira de um abismo mortal. Uma escolha precisa ser feita: dar um passo corajoso ou procurar uma alternativa arriscada para seguir em frente?"
+        }
+    ],
+    "4": [
+        {
+            "item": "Emboscada em uma rua estreita",
+            "descricao": "Você e seu grupo caminham por uma rua estreita quando de repente, inimigos saem das sombras e bloqueiam sua saída. Eles estão armados e prontos para atacar. Como você e seu grupo reagem a essa emboscada?"
+        },
+        {
+            "item": "O tremor começa a destruir o terreno",
+            "descricao": "O chão treme violentamente, rachando e criando fendas enormes. Estruturas ao redor começam a desabar. Você precisa decidir rapidamente se foge, tenta estabilizar a área ou encontrar um caminho seguro."
+        },
+        {
+            "item": "A porta do castelo se fecha e tranca",
+            "descricao": "Você chega à porta do castelo, mas ela se fecha e tranca magicamente, sem aviso. Há uma sombra de uma figura nas janelas do castelo. Como você vai descobrir o segredo para abrir a porta ou encontrar outra forma de entrar?"
+        },
+        {
+            "item": "Você é envenenado por um inimigo invisível",
+            "descricao": "Você sente uma dor intensa em seu peito e logo percebe que foi envenenado. Você não vê o inimigo, mas sabe que ele está por perto. Como vai localizar o inimigo e neutralizar o veneno?"
+        },
+        {
+            "item": "O portal está instável",
+            "descricao": "Você e seus aliados encontram um portal que pode levá-los ao próximo objetivo, mas ele começa a se distorcer e ficar instável, criando uma atração magnética. Você entra ou tenta encontrar uma forma de estabilizar o portal?"
+        },
+        {
+            "item": "O rio começa a inundar rapidamente",
+            "descricao": "Após atravessar um rio estreito, uma tempestade faz com que o nível da água comece a subir rapidamente. Você e seu grupo estão em uma posição difícil para escapar. Como vocês vão reagir antes que o rio os arraste?"
+        },
+        {
+            "item": "O líder do bando desafia você para um duelo",
+            "descricao": "O líder de um bando de bandidos ou um inimigo imponente desafia você para um duelo de vida ou morte. O que você faz? Aceita o desafio ou tenta encontrar uma alternativa?"
+        },
+        {
+            "item": "Você encontra uma sala cheia de armadilhas",
+            "descricao": "Você entra em uma sala aparentemente simples, mas logo percebe que está cheia de armadilhas mortais, como dardos, lâminas e pedras rolantes. Como você vai superar essa sala sem ser ferido?"
+        },
+        {
+            "item": "O tesouro está guardado por um guardião místico",
+            "descricao": "Você encontra o tesouro que estava buscando, mas ele é protegido por um guardião místico ou uma criatura que bloqueia o caminho. Como você vai derrotá-lo ou passar sem lutar?"
+        },
+        {
+            "item": "Fogo começa a consumir a floresta",
+            "descricao": "Enquanto atravessa uma floresta densa, você vê que um incêndio se espalha rapidamente. Você tem pouco tempo para escapar. Como vai agir para salvar a si mesmo e aos seus aliados?"
+        }
+    ],
+     "5": [
+        {
+            "item": "O colosso começa a atacar sua vila",
+            "descricao": "Você e seu grupo retornam à vila e encontram um colosso (criatura gigante) atacando as construções. O terror se espalha, e você tem que decidir rapidamente: enfrentar a criatura ou ajudar os aldeões a fugir?"
+        },
+        {
+            "item": "Você é preso em um ciclo temporal",
+            "descricao": "Você e seu grupo estão em uma caverna, quando de repente o tempo começa a se distorcer. O mesmo evento começa a se repetir de forma incontrolável. Você percebe que está preso em um ciclo temporal. Como você quebra esse ciclo?"
+        },
+        {
+            "item": "Um inimigo sorcerer invoca uma tempestade mágica",
+            "descricao": "Um inimigo poderoso, um mago ou feiticeiro, invoca uma tempestade de magia pura sobre a área, causando destruição massiva. O que você faz para resistir ou interromper a tempestade antes que ela acabe com tudo ao seu redor?"
+        },
+        {
+            "item": "Você encontra um artefato amaldiçoado",
+            "descricao": "Você encontra um artefato poderoso, mas assim que o toca, uma maldição começa a afetar você e seus aliados. O artefato exala uma aura de morte e desespero. Como você quebra a maldição antes que ela consuma todos ao seu redor?"
+        },
+        {
+            "item": "O dragão começa a destruir a cidade",
+            "descricao": "Você e seu grupo entram na cidade e percebem que um dragão aterrador está destruindo tudo com seu fogo. O pânico se espalha rapidamente. Como você vai proteger os civis ou parar o dragão?"
+        },
+        {
+            "item": "Um portal para o inferno se abre",
+            "descricao": "Enquanto explora uma masmorra, um portal infernal se abre diante de você, liberando criaturas infernais em uma fúria imensa. Como você lida com essa invasão e fecha o portal?"
+        },
+        {
+            "item": "O mar começa a engolir a terra",
+            "descricao": "A terra sob seus pés começa a ser engolida por um grande tsunami ou enchente. O mar se aproxima rapidamente, e você tem que correr para escapar da força destrutiva da água. Como você vai agir?"
+        },
+        {
+            "item": "Cair em um abismo dimensional",
+            "descricao": "Você está em um ambiente instável e de repente a terra começa a ceder, criando um abismo dimensional. Você cai em um novo plano ou uma dimensão desconhecida. Como você vai sobreviver e encontrar uma maneira de voltar ao seu plano?"
+        },
+        {
+            "item": "As estrelas caem do céu",
+            "descricao": "Um evento catastrófico ocorre quando várias estrelas parecem cair do céu, causando destruição e caos. Como você reage a esse fenômeno que pode mudar a realidade ao seu redor?"
+        },
+        {
+            "item": "Você enfrenta uma criatura que controla mentes",
+            "descricao": "Uma criatura com poderes psíquicos começa a invadir sua mente e a dos seus aliados, tentando controlá-los. Como você protege sua mente e a dos outros enquanto tenta derrotar essa ameaça mental?"
+        }
+    ],
+    "6": [
+        {
+            "item": "O cataclismo começa",
+            "descricao": "O céu se abre e uma chuva de fogo cai sobre a terra. Um cataclismo mágico está em andamento, ameaçando destruir todo o mundo. Você precisa decidir rapidamente: onde buscar abrigo ou como tentar impedir o evento apocalíptico?"
+        },
+        {
+            "item": "A realidade começa a se fragmentar",
+            "descricao": "A realidade ao seu redor começa a se fragmentar, distorcendo o tempo e o espaço. Você vê várias versões de si mesmo e do mundo. Como você encontra uma maneira de restaurar a ordem ou escapar da distorção da realidade?"
+        },
+        {
+            "item": "O dragão ancestral renasce",
+            "descricao": "Você presencia o renascimento de um dragão ancestral, uma criatura com o poder de destruir o mundo. O dragão se ergue, queimando tudo em seu caminho. Como você enfrenta essa ameaça ou tenta deter o seu poder devastador?"
+        },
+        {
+            "item": "Você é transportado para uma dimensão paralela",
+            "descricao": "Você e seu grupo são transportados para uma dimensão paralela onde a física e as leis da natureza não se aplicam. A realidade é mutável e imprevisível. Como você lida com esse novo ambiente e encontra uma forma de retornar?"
+        },
+        {
+            "item": "O próprio tempo começa a desmoronar",
+            "descricao": "O tempo começa a colapsar, e as linhas temporais se sobrepõem. O passado e o futuro começam a se misturar. Como você pode consertar essa distorção ou escapar de uma existência onde o tempo não existe mais?"
+        },
+        {
+            "item": "O portal da destruição se abre",
+            "descricao": "Um portal gigantesco se abre, liberando seres de outra dimensão. A destruição é inevitável. Como você vai fechar o portal e impedir que a destruição se espalhe por toda a terra?"
+        },
+        {
+            "item": "O fim das estrelas",
+            "descricao": "As estrelas começam a desaparecer do céu, como se o universo estivesse morrendo. Sem as estrelas, a magia começa a falhar e os ciclos da natureza se quebram. O que você faz para evitar que o mundo entre em colapso?"
+        },
+        {
+            "item": "A destruição do plano material",
+            "descricao": "O próprio plano material começa a desintegrar, com o espaço e as coisas se desfazendo em partículas de energia. Como você encontra uma maneira de sobreviver ou restaurar a estabilidade do plano?"
+        },
+        {
+            "item": "A morte das divindades",
+            "descricao": "As divindades começam a morrer, deixando o mundo sem seu poder protetor. O equilíbrio entre o bem e o mal é quebrado. Como você vai restaurar a ordem divina ou sobreviver sem a presença dos deuses?"
+        },
+        {
+            "item": "O fim do mundo conhecido",
+            "descricao": "A terra começa a se fragmentar, montanhas caem e oceanos se tornam furiosos. O mundo está em ruínas, e você precisa encontrar uma maneira de salvar o que resta ou escapar para um novo mundo."
+        }
+    ]
+}
