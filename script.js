@@ -13,6 +13,18 @@ let currentAdventure = {
     }
 };
 
+// Variáveis globais para controlar a batalha
+let currentBattle = {
+    players: [],
+    mob: null,
+    mobMaxHP: 0,
+    currentRound: 1,
+    battleLog: [],
+    isInBattle: false,
+    currentTurnPlayerIndex: 0,
+    battlePhase: 'setup' // setup, mobAttack, playerTurns, mobCounter, battleEnd
+};
+
 // Funções Utilitárias
 function rollDice(notation) {
     const match = notation.match(/(\d+)d(\d+)([\+\-]?\d*)/);
@@ -31,6 +43,26 @@ function rollDice(notation) {
 
 function getRandomElement(array) {
     return array[Math.floor(Math.random() * array.length)];
+}
+
+// Função para gerar HTML da imagem do item
+function getItemImageHTML(itemName) {
+    if (!itemName) return '';
+    // Normaliza o nome: remove acentos, minúsculas, espaços viram _
+    // Ex: "Dragão Vermelho" -> "dragao_vermelho"
+    const fileName = itemName.toLowerCase()
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+        .replace(/\s+/g, '_')
+        .replace(/[^a-z0-9_]/g, '');
+    
+    return `
+        <div class="item-image-container" style="text-align: center; margin-bottom: 15px;">
+            <img src="imagens/${fileName}.jpg" 
+                 alt="${itemName}" 
+                 style="max-width: 100%; max-height: 300px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.5); border: 1px solid #444;"
+                 onerror="this.parentElement.style.display='none'">
+        </div>
+    `;
 }
 
 function getDifficulty() {
@@ -79,6 +111,7 @@ function generateAdventure() {
     // Mostrar masmorra
     const dungeonContent = `
         <div class="dungeon-card">
+            ${getItemImageHTML(dungeon.item)}
             <h3>📍 ${dungeon.item}</h3>
             <p>${dungeon.descricao}</p>
             <p style="margin-top: 10px; font-size: 0.9em; color: #b0b0b0;"><strong>⚔️ Dificuldade:</strong> ${difficulty}/6 | <strong>Nível:</strong> ${level}</p>
@@ -98,6 +131,7 @@ function generateAdventure() {
 function showAdventureActions() {
     const actions = `
         <div class="adventure-buttons">
+            <button class="btn-adventure" onclick="initiateBattle()">⚔️ Iniciar Batalha</button>
             <button class="btn-adventure" onclick="showPlayerAttackGenerator()">⚔️ Ataque do Jogador</button>
             <button class="btn-adventure" onclick="generateBonus()">✨ Gerar Bônus</button>
             <button class="btn-adventure" onclick="generateDamage()">💢 Gerar Dano</button>
@@ -155,6 +189,7 @@ function generateBonusWithLevel() {
     const log = `
         <div class="adventure-log">
             <h4>✨ Bônus Encontrado (Nível: ${bonusLevel}/6)</h4>
+            ${getItemImageHTML(bonus.item)}
             <p><strong>${bonus.item}</strong></p>
             <p>${bonus.descricao}</p>
         </div>
@@ -476,6 +511,7 @@ function generateDamageWithLevel() {
     const log = `
         <div class="adventure-log" style="border-left-color: #f44336;">
             <h4>💢 Dano Recebido (Nível: ${damageLevel}/6)</h4>
+            ${getItemImageHTML(damage.item)}
             <p><strong>${damage.item}</strong></p>
             <p>${damage.descricao}</p>
             <p style="margin-top: 10px;"><strong style="color: #f44336;">Dano: ${damageRoll} pontos</strong></p>
@@ -547,6 +583,7 @@ function generateMobWithLuck() {
         <div class="adventure-log">
             <h4>👹 Mob Encontrado (Sorte: ${mobLuck}/6)</h4>
             <div class="mob-card">
+                ${getItemImageHTML(mob.item)}
                 <div class="mob-header">
                     <div class="mob-name">${mob.item}</div>
                     <div style="display: flex; gap: 20px;">
@@ -971,6 +1008,7 @@ function generateTrapWithLevel() {
     const log = `
         <div class="adventure-log" style="border-left-color: #ff9800;">
             <h4>🔒 Armadilha Ativada (Nível: ${trapLevel}/6)</h4>
+            ${getItemImageHTML(trap.item)}
             <p><strong>${trap.item}</strong></p>
             <p>${trap.descricao}</p>
         </div>
@@ -1022,6 +1060,7 @@ function generateChaosWithLevel() {
     const log = `
         <div class="adventure-log" style="border-left-color: #9c27b0;">
             <h4>🌀 Evento Caótico (Nível: ${chaosLevel}/6)</h4>
+            ${getItemImageHTML(chaos.item)}
             <p><strong>${chaos.item}</strong></p>
             <p>${chaos.descricao}</p>
         </div>
@@ -1073,6 +1112,7 @@ function generateRewardWithLevel() {
     const log = `
         <div class="adventure-log" style="border-left-color: #4caf50;">
             <h4>🎁 Recompensa Encontrada (Nível: ${rewardLevel}/6)</h4>
+            ${getItemImageHTML(reward.item)}
             <p><strong>${reward.item}</strong></p>
             <p>${reward.descricao}</p>
         </div>
@@ -1161,16 +1201,14 @@ function generateNextEvent() {
             <h4>🔮 Próximo Evento Determinado</h4>
             <p><strong>Tipo:</strong> ${eventDisplay[selectedEventType]}</p>
             <p><strong>Nível:</strong> ${level}/6</p>
-            <p style="margin-top: 10px; color: #90caf9;">O que virá a seguir...</p>
+            <p style="margin-top: 10px; color: #90caf9;">⚙️ Você deve executar este evento antes de gerar o próximo!</p>
+            <div style="margin-top: 15px;">
+                <button class="btn btn-primary" onclick="generateEventByType('${selectedEventType}', ${level})">▶️ Executar ${eventDisplay[selectedEventType]}</button>
+            </div>
         </div>
     `;
     
     document.getElementById('adventureContent').innerHTML += log;
-    
-    // Gerar o evento após um pequeno delay visual
-    setTimeout(() => {
-        generateEventByType(selectedEventType, level);
-    }, 500);
 }
 
 function generateEventByType(type, level) {
@@ -1203,6 +1241,7 @@ function generateMobDirect(level) {
     const log = `
         <div class="adventure-log">
             <h4>👹 Mob Aparece! (Nível: ${level}/6)</h4>
+            ${getItemImageHTML(mob.item)}
             <p><strong>${mob.item}</strong></p>
             <p>${mob.descricao}</p>
             <p style="margin-top: 10px; font-size: 0.9em;"><strong>Dano:</strong> ${mob.dano}</p>
@@ -1218,6 +1257,7 @@ function generateTrapDirect(level) {
     const log = `
         <div class="adventure-log" style="border-left-color: #ff9800;">
             <h4>🔒 Armadilha Aparece! (Nível: ${level}/6)</h4>
+            ${getItemImageHTML(trap.item)}
             <p><strong>${trap.item}</strong></p>
             <p>${trap.descricao}</p>
         </div>
@@ -1232,6 +1272,7 @@ function generateRewardDirect(level) {
     const log = `
         <div class="adventure-log" style="border-left-color: #4caf50;">
             <h4>🎁 Recompensa Aparece! (Nível: ${level}/6)</h4>
+            ${getItemImageHTML(reward.item)}
             <p><strong>${reward.item}</strong></p>
             <p>${reward.descricao}</p>
         </div>
@@ -1246,6 +1287,7 @@ function generateChaosDirect(level) {
     const log = `
         <div class="adventure-log" style="border-left-color: #9c27b0;">
             <h4>🌀 Caos Aparece! (Nível: ${level}/6)</h4>
+            ${getItemImageHTML(chaos.item)}
             <p><strong>${chaos.item}</strong></p>
             <p>${chaos.descricao}</p>
         </div>
@@ -1259,6 +1301,7 @@ function generatePortal(level) {
     const log = `
         <div class="adventure-log" style="border-left-color: #e91e63; background: rgba(233, 30, 99, 0.1);">
             <h4>✨ Portal Abre! Teleporte para Nova Masmorra (Nível: ${level}/6)</h4>
+            ${getItemImageHTML(newDungeon.item)}
             <p><strong>${newDungeon.item}</strong></p>
             <p>${newDungeon.descricao}</p>
             <p style="margin-top: 10px; font-style: italic; color: #f48fb1;">Você foi transportado para um novo local...</p>
@@ -1287,6 +1330,830 @@ function rollDiceSimple(diceType) {
             <p class="dice-range">(1 - ${max})</p>
         </div>
     `;
+}
+
+// ============ SISTEMA DE BATALHA ============
+
+// Iniciar configuração de batalha
+function initiateBattle() {
+    document.getElementById('adventureContent').innerHTML = '';
+    document.getElementById('actionButtons').style.display = 'none';
+    
+    const modal = document.createElement('div');
+    modal.className = 'modal-overlay';
+    modal.innerHTML = `
+        <div class="modal-content">
+            <h3>⚔️ Configurar Batalha</h3>
+            <div class="battle-setup">
+                <label for="numPlayers">👥 Número de Jogadores:</label>
+                <input type="number" id="numPlayers" min="1" max="6" value="2" class="input-field">
+                <button class="btn btn-primary" onclick="setupPlayerNames()">Próximo</button>
+                <button class="btn btn-secondary" onclick="this.closest('.modal-overlay').remove()">Cancelar</button>
+            </div>
+        </div>
+    `;
+    
+    document.body.appendChild(modal);
+}
+
+// Configurar nomes dos jogadores
+function setupPlayerNames() {
+    const numPlayers = parseInt(document.getElementById('numPlayers').value);
+    
+    if (numPlayers < 1 || numPlayers > 6) {
+        alert('Por favor, escolha entre 1 e 6 jogadores');
+        return;
+    }
+    
+    document.querySelector('.modal-overlay').remove();
+    
+    let formHTML = `
+        <div class="modal-overlay">
+            <div class="modal-content">
+                <h3>👥 Nomes e HP dos Jogadores</h3>
+                <div class="battle-setup">
+    `;
+    
+    for (let i = 0; i < numPlayers; i++) {
+        formHTML += `
+            <div style="margin-bottom: 15px; padding: 10px; background: rgba(255,255,255,0.05); border-radius: 5px;">
+                <label>Jogador ${i + 1}:</label>
+                <input type="text" class="player-name" placeholder="Nome" value="Jogador ${i + 1}" class="input-field">
+                <label style="margin-top: 5px;">HP:</label>
+                <input type="number" class="player-hp" min="1" max="100" value="30" class="input-field">
+                <label style="margin-top: 5px;">Poder de Ataque:</label>
+                <input type="number" class="player-power" min="1" max="100" value="20" class="input-field">
+                <label style="margin-top: 5px;">Defesa (%):</label>
+                <input type="number" class="player-def" min="0" max="90" value="0" class="input-field">
+            </div>
+        `;
+    }
+    
+    formHTML += `
+                    <button class="btn btn-primary" onclick="startBattle()">Iniciar Batalha</button>
+                    <button class="btn btn-secondary" onclick="this.closest('.modal-overlay').remove()">Cancelar</button>
+                </div>
+            </div>
+        </div>
+    `;
+    
+    document.body.insertAdjacentHTML('beforeend', formHTML);
+}
+
+// Iniciar a batalha
+function startBattle() {
+    const playerNames = document.querySelectorAll('.player-name');
+    const playerHPs = document.querySelectorAll('.player-hp');
+    const playerPowers = document.querySelectorAll('.player-power');
+    
+    // Configurar jogadores
+    currentBattle.players = [];
+    const playerDefs = document.querySelectorAll('.player-def');
+    playerNames.forEach((name, index) => {
+        const defVal = playerDefs[index] ? parseInt(playerDefs[index].value) : 0;
+        const powerVal = playerPowers[index] ? parseInt(playerPowers[index].value) : 20;
+        currentBattle.players.push({
+            name: name.value || `Jogador ${index + 1}`,
+            hp: parseInt(playerHPs[index].value),
+            maxHP: parseInt(playerHPs[index].value),
+            poder: powerVal,
+            defesa: isNaN(defVal) ? 0 : defVal,
+            isAlive: true
+        });
+    });
+    
+    // Após configurar jogadores, pedimos ao usuário que defina o nível da batalha (d6)
+    document.querySelector('.modal-overlay').remove();
+
+    const modal = document.createElement('div');
+    modal.className = 'modal-overlay';
+    modal.innerHTML = `
+        <div class="modal-content">
+            <h3>🎲 Definir Nível da Batalha (d6)</h3>
+            <p>Você pode rolar o d6 automaticamente ou inserir manualmente um número de 1 a 6.</p>
+            <div style="display:flex; gap:10px; align-items:center; margin-top:10px;">
+                <button class="btn btn-primary" id="autoRollLevel">Rolar 1d6</button>
+                <input type="number" id="manualLevelInput" min="1" max="6" placeholder="1-6" class="input-field">
+                <button class="btn btn-primary" id="confirmLevel">Confirmar</button>
+                <button class="btn btn-secondary" id="cancelLevel">Cancelar</button>
+            </div>
+            <p style="margin-top:10px; color:#b0b0b0;">Valor atual: <span id="currentLevelDisplay">-</span></p>
+        </div>
+    `;
+
+    document.body.appendChild(modal);
+
+    const autoBtn = modal.querySelector('#autoRollLevel');
+    const manualInput = modal.querySelector('#manualLevelInput');
+    const currentDisplay = modal.querySelector('#currentLevelDisplay');
+    const confirmBtn = modal.querySelector('#confirmLevel');
+    const cancelBtn = modal.querySelector('#cancelLevel');
+
+    let chosenLevel = null;
+
+    autoBtn.addEventListener('click', () => {
+        chosenLevel = rollDice('1d6');
+        currentDisplay.textContent = chosenLevel;
+    });
+
+    manualInput.addEventListener('input', () => {
+        const v = parseInt(manualInput.value);
+        if (!isNaN(v) && v >= 1 && v <= 6) {
+            chosenLevel = v;
+            currentDisplay.textContent = chosenLevel;
+        }
+    });
+
+    confirmBtn.addEventListener('click', () => {
+        if (!chosenLevel) {
+            alert('Por favor, defina um valor de 1 a 6 ou role o dado.');
+            return;
+        }
+        finalizeStartBattle(chosenLevel);
+        modal.remove();
+    });
+
+    cancelBtn.addEventListener('click', () => {
+        modal.remove();
+        backToMenu();
+    });
+}
+
+// Obter cor baseado em dificuldade
+function getDifficultyColor(roll) {
+    if (roll <= 2) return '#4caf50'; // Verde - Fácil
+    if (roll <= 4) return '#ff9800'; // Laranja - Médio
+    return '#ff5722'; // Vermelho - Difícil
+}
+
+// Pegar uma descrição curta do mob (tudo antes da seção **Ataques** se existir)
+function getMobShortDescription(mob) {
+    if (!mob || !mob.descricao) return '';
+    const idx = mob.descricao.indexOf('**Ataques**');
+    if (idx !== -1) {
+        return mob.descricao.substring(0, idx).trim();
+    }
+    // fallback: retornar os primeiros 160 caracteres
+    return mob.descricao.substring(0, 160).trim() + (mob.descricao.length > 160 ? '...' : '');
+}
+
+// Finalizar inicialização da batalha após escolher o nível (1-6)
+function finalizeStartBattle(battleLevelDice) {
+    currentBattle.battleLevel = battleLevelDice;
+
+    // Selecionar pool de mobs com base no número do dado (1..6)
+    const mobPool = gameData.mobs[battleLevelDice] || [];
+    const selectedMobData = getRandomElement(mobPool);
+
+    // Usar HP e ataques definidos em mobs.json quando disponíveis
+    const rawMobHP = (selectedMobData.hp && Number(selectedMobData.hp)) ? Number(selectedMobData.hp) : (() => {
+        // fallback: 1d6 por jogador
+        let h = 0;
+        for (let i = 0; i < currentBattle.players.length; i++) h += rollDice('1d6');
+        return h;
+    })();
+    // Reduzir HP em 50% para facilitar a batalha (antes era 20%)
+    const mobHP = Math.max(1, Math.floor(rawMobHP * 0.5));
+
+    currentBattle.mob = {
+        name: selectedMobData.item,
+        descricao: selectedMobData.descricao,
+        hp: mobHP,
+        maxHP: mobHP,
+        ataques: selectedMobData.ataques || [],
+        level: battleLevelDice,
+        poder: selectedMobData.poder || 0
+    };
+    currentBattle.mobMaxHP = mobHP;
+    currentBattle.isInBattle = true;
+    currentBattle.battlePhase = 'mobAttack';
+    currentBattle.battleLog = [];
+    currentBattle.currentRound = 1;
+    currentBattle.lastRoll = null; // roll usado para ataques do Mob (manual)
+    currentBattle.playerLastRoll = null; // roll usado para o jogador atual (manual)
+
+    document.getElementById('adventureContent').innerHTML = '';
+
+    // Construir lista de ataques HTML
+    let attacksListHTML = '';
+    if (currentBattle.mob.ataques && currentBattle.mob.ataques.length) {
+        attacksListHTML = '<ul style="margin:6px 0 0 18px;">';
+        currentBattle.mob.ataques.forEach(a => {
+            attacksListHTML += `<li><strong>${a.nome}</strong> — ${a.dano}</li>`;
+        });
+        attacksListHTML += '</ul>';
+    }
+
+    const mobInfoHTML = `
+        <div class="mob-info-card">
+            <h2>⚔️ Mob Encontrado!</h2>
+            ${getItemImageHTML(currentBattle.mob.name)}
+            <p><strong>Nome:</strong> ${currentBattle.mob.name}</p>
+            <p><strong>Nível (d6):</strong> <span style="color: ${getDifficultyColor(battleLevelDice)}">${battleLevelDice}</span></p>
+            <p><strong>HP:</strong> ${currentBattle.mob.maxHP}</p>
+            <p style="margin-top:8px;"><strong>Descrição:</strong></p>
+            <div style="background: rgba(0,0,0,0.04); padding:10px; border-radius:6px; white-space:pre-wrap;">${currentBattle.mob.descricao}</div>
+            <p style="margin-top:8px;"><strong>Ataques:</strong></p>
+            ${attacksListHTML}
+            <p style="margin-top:8px;"><strong>Poder:</strong> ${currentBattle.mob.poder || 0}</p>
+        </div>
+    `;
+
+    document.getElementById('adventureContent').innerHTML += mobInfoHTML;
+
+    setTimeout(() => {
+        displayBattleStatus();
+        // Wait for the user to roll attack d6 manually before executing mob attack
+    }, 800);
+}
+
+// Exibir status da batalha
+function displayBattleStatus() {
+    let statusHTML = `
+        <div class="battle-status">
+            <h2>⚔️ Batalha em Progresso - Rodada ${currentBattle.currentRound}</h2>
+            
+            <div class="battle-info">
+                <div class="mob-status">
+                    <h3>${currentBattle.mob.name}</h3>
+                    ${getItemImageHTML(currentBattle.mob.name)}
+                    <p style="font-size: 0.85em; color: #ffb74d; margin-bottom: 10px;">
+                        Nível (d6): <span style="color: ${getDifficultyColor(currentBattle.battleLevel || currentBattle.mob.level)}">${currentBattle.battleLevel || currentBattle.mob.level}</span>
+                    </p>
+                    <div class="hp-bar">
+                        <div class="hp-fill" style="width: ${(currentBattle.mob.hp / currentBattle.mobMaxHP) * 100}%"></div>
+                    </div>
+                    <p>HP: ${Math.max(0, currentBattle.mob.hp)} / ${currentBattle.mobMaxHP}</p>
+                </div>
+                
+                <div class="players-status">
+                    <h3>👥 Jogadores</h3>
+    `;
+    
+    currentBattle.players.forEach((player, index) => {
+        const hpPercent = (player.hp / player.maxHP) * 100;
+        const statusClass = player.hp <= 0 ? 'dead' : player.hp <= player.maxHP / 2 ? 'wounded' : '';
+        
+        statusHTML += `
+            <div class="player-status ${statusClass}">
+                <p><strong>${player.name}</strong></p>
+                <div class="hp-bar">
+                    <div class="hp-fill" style="width: ${hpPercent}%"></div>
+                </div>
+                <p>HP: ${Math.max(0, player.hp)} / ${player.maxHP}</p>
+                <p>Defesa: ${player.defesa || 0}%</p>
+            </div>
+        `;
+    });
+    
+    statusHTML += `
+                </div>
+            </div>
+        </div>
+    `;
+    
+    // Controles para rolar/definir manualmente o d6 que será usado para decidir fraco/normal/crítico
+    statusHTML += `
+        <div style="margin-top:12px; display:flex; gap:10px; align-items:center;">
+            <div style="flex:1;">
+                <label><strong>Último Rolamento (d6):</strong> <span id="lastRollDisplay">${currentBattle.lastRoll || '-'}</span></label>
+            </div>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <button class="btn btn-primary" id="rollAttackD6">Rolar d6</button>
+                <input type="number" id="manualAttackRoll" min="1" max="6" placeholder="1-6" class="input-field" style="width:70px;">
+                <button class="btn btn-primary" id="setAttackRoll">Definir</button>
+                <button class="btn btn-secondary" id="clearAttackRoll">Limpar</button>
+                <button class="btn btn-primary" id="executeMobAttackBtn">▶️ Executar Ataque do Mob</button>
+            </div>
+        </div>
+    `;
+
+    document.getElementById('adventureContent').innerHTML = statusHTML;
+
+    // Event listeners para os controles de roll
+    const rollBtn = document.getElementById('rollAttackD6');
+    const setBtn = document.getElementById('setAttackRoll');
+    const clearBtn = document.getElementById('clearAttackRoll');
+    const manualInput = document.getElementById('manualAttackRoll');
+    const lastDisplay = document.getElementById('lastRollDisplay');
+
+    if (rollBtn) rollBtn.addEventListener('click', () => {
+        const v = rollDice('1d6');
+        currentBattle.lastRoll = v;
+        if (lastDisplay) lastDisplay.textContent = v;
+        displayBattleStatus();
+    });
+    if (setBtn) setBtn.addEventListener('click', () => {
+        const v = parseInt(manualInput.value);
+        if (!isNaN(v) && v >= 1 && v <= 6) {
+            currentBattle.lastRoll = v;
+            if (lastDisplay) lastDisplay.textContent = v;
+            displayBattleStatus();
+        } else {
+            alert('Insira um número entre 1 e 6');
+        }
+    });
+    if (clearBtn) clearBtn.addEventListener('click', () => {
+        currentBattle.lastRoll = null;
+        if (lastDisplay) lastDisplay.textContent = '-';
+        displayBattleStatus();
+    });
+    // Botão para executar o ataque do Mob manualmente
+    const execBtn = document.getElementById('executeMobAttackBtn');
+    if (execBtn) execBtn.addEventListener('click', () => {
+        performMobAttackIfReady();
+    });
+}
+
+// Log de batalha
+function addBattleLog(message) {
+    currentBattle.battleLog.push(message);
+    const logDiv = document.getElementById('adventureContent');
+    
+    const logEntry = `
+        <div class="battle-log-entry">
+            ${message}
+        </div>
+    `;
+    
+    logDiv.insertAdjacentHTML('beforeend', logEntry);
+}
+
+// Ataque do Mob
+// Determinar se o ataque é fraco, normal ou crítico
+function determineAttackType() {
+    // Se houver um último roll manual, usamos esse valor.
+    // Senão, se houver um level definido, podemos usá-lo como fallback.
+    const roll = (currentBattle && currentBattle.lastRoll) ? currentBattle.lastRoll : ((currentBattle && currentBattle.battleLevel) ? currentBattle.battleLevel : rollDice('1d6'));
+    let type = '';
+    let multiplier = 1;
+    let emoji = '';
+
+    // Balanceamento: Critico só em 6, fraco em 1-2, normal em 3-5
+    if (roll <= 2) {
+        type = 'FRACO';
+        multiplier = 0.75; // fraco agora reduz menos (75%) para não matar tão fácil
+        emoji = '❄️';
+    } else if (roll === 6) {
+        type = 'CRÍTICO';
+        multiplier = 1.25; // crítico menos punitivo
+        emoji = '⚡';
+    } else {
+        type = 'NORMAL';
+        multiplier = 1;
+        emoji = '⚔️';
+    }
+    
+    return { roll, type, multiplier, emoji };
+}
+
+// Descrição do tipo de ataque
+function getAttackTypeDescription(attackType) {
+    const descriptions = {
+        'FRACO': 'O golpe é fraco e mal conecta!',
+        'NORMAL': 'Um golpe bem executado!',
+        'CRÍTICO': 'Um golpe DEVASTADOR!'
+    };
+    return descriptions[attackType] || '';
+}
+
+// Escala de dano baseada no nível do mob para reduzir danos em níveis baixos
+function getLevelDamageScale(level) {
+    // Mais granularidade para balanceamento - Drasticamente reduzido
+    if (!level || level <= 1) return 0.2; // Nível 1: dano mínimo
+    if (level === 2) return 0.3;
+    if (level === 3) return 0.4;
+    if (level === 4) return 0.5;
+    if (level === 5) return 0.6;
+    return 0.7; // nível 6 dano controlado
+}
+
+function getAttacksCountForLevel(level) {
+    // Mapear número de ataques por nível (menos ataques em níveis baixos)
+    // 1 -> 1, 2 -> 1, 3 -> 1, 4 -> 2, 5 -> 2, 6 -> 3
+    const map = {1:1,2:1,3:1,4:2,5:2,6:3};
+    return map[level] || 1;
+}
+
+// Força a execução manual do ataque do mob — requer que o usuário tenha definido/rolado o d6
+function performMobAttackIfReady() {
+    if (!currentBattle || !currentBattle.isInBattle) return;
+    if (currentBattle.battlePhase !== 'mobAttack') {
+        alert('Não é a vez do Mob agora. Aguarde até o Mob atacar.');
+        return;
+    }
+    if (!currentBattle.lastRoll) {
+        alert('Por favor, role ou defina o d6 antes de executar o ataque do Mob.');
+        return;
+    }
+    // Executa o ataque do Mob usando o roll manual atual
+    executeMobFirstAttack();
+}
+
+function executeMobFirstAttack() {
+    setTimeout(() => {
+        const alivePlayersIndices = currentBattle.players
+            .map((p, i) => p.isAlive ? i : null)
+            .filter(i => i !== null);
+        
+        if (alivePlayersIndices.length === 0) {
+            endBattle(false);
+            return;
+        }
+        
+        let logMessage = `<span style="color: #ff6b6b;">🔥 ${currentBattle.mob.name} ataca!</span><br>`;
+        let totalDamage = 0;
+        const targetIndices = new Set();
+        
+        // Determinar quantos ataques o mob usa com base no level (1..6)
+        const attacksToUse = Math.min(currentBattle.mob.ataques.length, getAttacksCountForLevel(currentBattle.mob.level || 1));
+        
+        const mobShortDesc = getMobShortDescription(currentBattle.mob);
+        if (mobShortDesc) {
+            logMessage += `<div style="font-size:0.9em; color:#ffdba8; margin-top:6px;">${mobShortDesc}</div>`;
+        }
+
+        for (let i = 0; i < attacksToUse && alivePlayersIndices.length > 0; i++) {
+            const attack = currentBattle.mob.ataques[i];
+            if (!attack) continue;
+
+            // Rolar d6 para determinar tipo de ataque
+            const attackType = determineAttackType();
+
+            // Rolar dano do ataque
+            let baseDamage = rollDice(attack.dano);
+            const levelScale = getLevelDamageScale(currentBattle.mob.level || 1);
+            const finalDamage = Math.max(0, Math.floor(baseDamage * attackType.multiplier * levelScale));
+
+            const targetIndex = alivePlayersIndices[Math.floor(Math.random() * alivePlayersIndices.length)];
+            const targetPlayer = currentBattle.players[targetIndex];
+
+            const defensePercent = targetPlayer.defesa || 0;
+            const damageAfterDefense = Math.max(0, Math.floor(finalDamage * (1 - (defensePercent / 100))));
+            // Aplicar teto: não aplique mais do que 50% do HP máximo do jogador em um único ataque
+            const perAttackCap = Math.max(1, Math.floor(targetPlayer.maxHP * 0.25)); // Reduzido para 25%
+            const damageApplied = Math.min(damageAfterDefense, perAttackCap);
+
+            currentBattle.players[targetIndex].hp -= damageApplied;
+            targetIndices.add(targetIndex);
+            totalDamage += damageApplied;
+
+            // Cor baseada no tipo de ataque
+            let attackColor = '#4caf50'; // Verde - Normal
+            if (attackType.type === 'FRACO') attackColor = '#2196f3'; // Azul - Fraco
+            if (attackType.type === 'CRÍTICO') attackColor = '#ff5722'; // Vermelho - Crítico
+
+            // Descrição detalhada do ataque
+            logMessage += `<br><div style="border-left: 3px solid ${attackColor}; padding-left: 10px; margin: 10px 0;">`;
+            logMessage += `${attackType.emoji} <strong>${attack.nome}</strong><br>`;
+            logMessage += `<span style="color: ${attackColor};"><strong>${attackType.type}</strong></span> - ${getAttackTypeDescription(attackType.type)}<br>`;
+            logMessage += `Descrição do Mob: <em>${currentBattle.mob.name}</em> — ${mobShortDesc}<br>`;
+            logMessage += `Alvo: <strong>${targetPlayer.name}</strong> (Defesa: ${defensePercent}%)<br>`;
+            logMessage += `Dano Rolado: ${baseDamage} ${attackType.type === 'FRACO' ? '(75%)' : attackType.type === 'CRÍTICO' ? '(125%)' : '(100%)'} x${levelScale} = <strong>${finalDamage}</strong><br>`;
+            logMessage += `Após Defesa (${defensePercent}%): <strong>${damageAfterDefense}</strong><br>`;
+            if (damageApplied < damageAfterDefense) {
+                logMessage += `<em>Aplicado teto por ataque: ${damageApplied} (máx ${perAttackCap})</em><br>`;
+            } else {
+                logMessage += `Dano aplicado: <strong>${damageApplied}</strong><br>`;
+            }
+            logMessage += `</div>`;
+        }
+        
+        logMessage += `<br><div style="background: rgba(255, 107, 107, 0.2); padding: 10px; border-radius: 5px;">`;
+        logMessage += `<strong>💥 Dano Total Recebido: ${totalDamage}</strong>`;
+        logMessage += `</div>`;
+        
+        // Verificar jogadores derrotados
+        currentBattle.players.forEach((player, index) => {
+            if (player.hp <= 0 && player.isAlive) {
+                player.isAlive = false;
+                logMessage += `<br><span style="color: #ff4444;">💀 ${player.name} foi derrotado!</span>`;
+            }
+        });
+        
+        addBattleLog(logMessage);
+        displayBattleStatus();
+        
+        // Verificar vitória/derrota
+        const allDefeated = currentBattle.players.every(p => !p.isAlive);
+        if (allDefeated) {
+            endBattle(false);
+            return;
+        }
+        
+        currentBattle.battlePhase = 'playerTurns';
+        currentBattle.currentTurnPlayerIndex = 0;
+        startPlayerTurns();
+    }, 1000);
+}
+
+// Turnos dos jogadores
+function startPlayerTurns() {
+    // Pular jogadores derrotados
+    while (currentBattle.currentTurnPlayerIndex < currentBattle.players.length &&
+           !currentBattle.players[currentBattle.currentTurnPlayerIndex].isAlive) {
+        currentBattle.currentTurnPlayerIndex++;
+    }
+    
+    if (currentBattle.currentTurnPlayerIndex >= currentBattle.players.length) {
+        // Todos os jogadores atacaram
+        mobCounterAttack();
+        return;
+    }
+    
+    const currentPlayer = currentBattle.players[currentBattle.currentTurnPlayerIndex];
+    const actionHTML = `
+        <div style="text-align: center; margin-top: 20px; padding: 15px; background: rgba(76, 175, 80, 0.1); border-left: 4px solid #4caf50; border-radius: 5px;">
+            <h3>⚔️ Turno de ${currentPlayer.name}</h3>
+            <p><strong>Poder de Ataque: ${currentPlayer.poder}</strong></p>
+            <p style="color: #b0b0b0; margin-bottom: 8px;">Role um d6: 1 (15%) a 6 (100% do Poder).</p>
+            <div style="display:flex; gap:8px; justify-content:center; align-items:center; margin-bottom:8px;">
+                <label><strong>Último Rolamento (d6):</strong> <span id="playerLastRollDisplay">${currentBattle.playerLastRoll || '-'}</span></label>
+            </div>
+            <div class="dice-options" style="justify-content: center; gap:8px;">
+                <button class="dice-btn" onclick="rollPlayerD6()">Rolar d6</button>
+                <input type="number" id="manualPlayerAttackRoll" min="1" max="6" placeholder="1-6" style="width:70px;">
+                <button class="dice-btn" onclick="setPlayerAttackRollFromInput()">Definir</button>
+                <button class="dice-btn" onclick="clearPlayerAttackRoll()">Limpar</button>
+                <button class="dice-btn" onclick="performPlayerAttackIfReady()">▶️ Executar Ataque do Jogador</button>
+            </div>
+            <div style="margin-top:10px;">Ou use o ataque automático: <button class="dice-btn" onclick="playerAttack(6)">Atacar (Auto d6)</button></div>
+        </div>
+    `;
+    
+    document.getElementById('adventureContent').insertAdjacentHTML('beforeend', actionHTML);
+}
+
+// Ataque do jogador
+function playerAttack(diceSize) {
+    const currentPlayer = currentBattle.players[currentBattle.currentTurnPlayerIndex];
+    
+    // Rolar d6 para determinar porcentagem do poder
+    const roll = rollDice('1d6');
+    
+    // Tabela de multiplicadores baseada no d6
+    // 1: 15%, 2: 30%, 3: 50%, 4: 70%, 5: 85%, 6: 100%
+    const multipliers = { 1: 0.15, 2: 0.30, 3: 0.50, 4: 0.70, 5: 0.85, 6: 1.00 };
+    const multiplier = multipliers[roll] || 0;
+    
+    const damage = Math.floor(currentPlayer.poder * multiplier);
+    
+    currentBattle.mob.hp -= damage;
+    // limpar roll manual do jogador após uso automático
+    currentBattle.playerLastRoll = null;
+    
+    const logMessage = `<span style="color: #4caf50;">⚔️ ${currentPlayer.name} ataca!</span><br>
+        Dado: <strong>${roll}</strong> (${(multiplier * 100).toFixed(0)}% de ${currentPlayer.poder})<br>
+        Dano causado: <strong>${damage}</strong><br>
+        HP do Mob: ${Math.max(0, currentBattle.mob.hp)} / ${currentBattle.mobMaxHP}`;
+    
+    addBattleLog(logMessage);
+    
+    // Verificar se mob foi derrotado
+    if (currentBattle.mob.hp <= 0) {
+        currentBattle.mob.hp = 0;
+        endBattle(true);
+        return;
+    }
+    
+    // Próximo jogador
+    currentBattle.currentTurnPlayerIndex++;
+    
+    setTimeout(() => {
+        displayBattleStatus();
+        startPlayerTurns();
+    }, 800);
+}
+
+// Ataque do jogador usando valor manual (rollValue)
+function playerAttackUsingValue(rollValue) {
+    const currentPlayer = currentBattle.players[currentBattle.currentTurnPlayerIndex];
+    const roll = parseInt(rollValue) || 0;
+
+    // Tabela de multiplicadores baseada no d6
+    const multipliers = { 1: 0.15, 2: 0.30, 3: 0.50, 4: 0.70, 5: 0.85, 6: 1.00 };
+    const multiplier = multipliers[roll] || 0;
+    const damage = Math.floor(currentPlayer.poder * multiplier);
+
+    currentBattle.mob.hp -= damage;
+    // limpar o roll manual após uso
+    currentBattle.playerLastRoll = null;
+
+    const logMessage = `<span style="color: #4caf50;">⚔️ ${currentPlayer.name} ataca (manual)!</span><br>
+        Dado: <strong>${roll}</strong> (${(multiplier * 100).toFixed(0)}% de ${currentPlayer.poder})<br>
+        Dano causado: <strong>${damage}</strong><br>
+        HP do Mob: ${Math.max(0, currentBattle.mob.hp)} / ${currentBattle.mobMaxHP}`;
+
+    addBattleLog(logMessage);
+
+    // Verificar se mob foi derrotado
+    if (currentBattle.mob.hp <= 0) {
+        currentBattle.mob.hp = 0;
+        endBattle(true);
+        return;
+    }
+
+    // Próximo jogador
+    currentBattle.currentTurnPlayerIndex++;
+
+    setTimeout(() => {
+        displayBattleStatus();
+        startPlayerTurns();
+    }, 800);
+}
+
+function rollPlayerD6() {
+    const v = rollDice('1d6');
+    currentBattle.playerLastRoll = v;
+    // atualizar display se presente
+    const disp = document.getElementById('playerLastRollDisplay');
+    if (disp) disp.textContent = v;
+}
+
+function setPlayerAttackRollFromInput() {
+    const inp = document.getElementById('manualPlayerAttackRoll');
+    if (!inp) return;
+    const v = parseInt(inp.value);
+    if (!isNaN(v) && v >= 1 && v <= 6) {
+        currentBattle.playerLastRoll = v;
+        const disp = document.getElementById('playerLastRollDisplay');
+        if (disp) disp.textContent = v;
+    } else {
+        alert('Insira um número entre 1 e 6');
+    }
+}
+
+function clearPlayerAttackRoll() {
+    currentBattle.playerLastRoll = null;
+    const disp = document.getElementById('playerLastRollDisplay');
+    if (disp) disp.textContent = '-';
+}
+
+function performPlayerAttackIfReady() {
+    if (!currentBattle || !currentBattle.isInBattle) return;
+    const currentPlayer = currentBattle.players[currentBattle.currentTurnPlayerIndex];
+    if (!currentPlayer || !currentPlayer.isAlive) {
+        alert('Jogador não válido ou já derrotado.');
+        return;
+    }
+    if (!currentBattle.playerLastRoll) {
+        alert('Por favor, role ou defina o d6 antes de executar o ataque do jogador.');
+        return;
+    }
+    // Usar o valor definido para causar dano direto
+    playerAttackUsingValue(currentBattle.playerLastRoll);
+}
+
+// Contra-ataque do Mob
+function mobCounterAttack() {
+    currentBattle.battlePhase = 'mobCounter';
+    
+    setTimeout(() => {
+        const alivePlayersIndices = currentBattle.players
+            .map((p, i) => p.isAlive ? i : null)
+            .filter(i => i !== null);
+        
+        if (alivePlayersIndices.length === 0) {
+            endBattle(false);
+            return;
+        }
+        
+        let logMessage = `<span style="color: #ff6b6b;">🔥 ${currentBattle.mob.name} contra-ataca novamente!</span><br>`;
+        let totalDamage = 0;
+        const targetIndices = new Set();
+        
+        // Determinar quantos ataques o mob usa com base no nível (mapa)
+        const attacksToUse = Math.min(currentBattle.mob.ataques.length, getAttacksCountForLevel(currentBattle.mob.level || 1));
+        const mobShortDesc = getMobShortDescription(currentBattle.mob);
+        if (mobShortDesc) {
+            logMessage += `<div style="font-size:0.9em; color:#ffdba8; margin-top:6px;">${mobShortDesc}</div>`;
+        }
+
+        for (let i = 0; i < attacksToUse && alivePlayersIndices.length > 0; i++) {
+            const attack = currentBattle.mob.ataques[i];
+            if (!attack) continue;
+
+            // Rolar d6 para determinar tipo de ataque
+            const attackType = determineAttackType();
+
+            // Rolar dano do ataque
+            let baseDamage = rollDice(attack.dano);
+            const levelScale = getLevelDamageScale(currentBattle.mob.level || 1);
+            const finalDamage = Math.max(0, Math.floor(baseDamage * attackType.multiplier * levelScale));
+
+            const targetIndex = alivePlayersIndices[Math.floor(Math.random() * alivePlayersIndices.length)];
+            const targetPlayer = currentBattle.players[targetIndex];
+
+            const defensePercent = targetPlayer.defesa || 0;
+            const damageAfterDefense = Math.max(0, Math.floor(finalDamage * (1 - (defensePercent / 100))));
+            const perAttackCap = Math.max(1, Math.floor(targetPlayer.maxHP * 0.25)); // Reduzido para 25%
+            const damageApplied = Math.min(damageAfterDefense, perAttackCap);
+
+            currentBattle.players[targetIndex].hp -= damageApplied;
+            targetIndices.add(targetIndex);
+            totalDamage += damageApplied;
+
+            // Cor baseada no tipo de ataque
+            let attackColor = '#4caf50'; // Verde - Normal
+            if (attackType.type === 'FRACO') attackColor = '#2196f3'; // Azul - Fraco
+            if (attackType.type === 'CRÍTICO') attackColor = '#ff5722'; // Vermelho - Crítico
+
+            // Descrição detalhada do ataque
+            logMessage += `<br><div style="border-left: 3px solid ${attackColor}; padding-left: 10px; margin: 10px 0;">`;
+            logMessage += `${attackType.emoji} <strong>${attack.nome}</strong><br>`;
+            logMessage += `<span style="color: ${attackColor};"><strong>${attackType.type}</strong></span> - ${getAttackTypeDescription(attackType.type)}<br>`;
+            logMessage += `Descrição do Mob: <em>${currentBattle.mob.name}</em> — ${mobShortDesc}<br>`;
+            logMessage += `Alvo: <strong>${targetPlayer.name}</strong> (Defesa: ${defensePercent}%)<br>`;
+            logMessage += `Dano Rolado: ${baseDamage} ${attackType.type === 'FRACO' ? '(75%)' : attackType.type === 'CRÍTICO' ? '(125%)' : '(100%)'} x${levelScale} = <strong>${finalDamage}</strong><br>`;
+            logMessage += `Após Defesa (${defensePercent}%): <strong>${damageAfterDefense}</strong><br>`;
+            if (damageApplied < damageAfterDefense) {
+                logMessage += `<em>Aplicado teto por ataque: ${damageApplied} (máx ${perAttackCap})</em><br>`;
+            } else {
+                logMessage += `Dano aplicado: <strong>${damageApplied}</strong><br>`;
+            }
+            logMessage += `</div>`;
+        }
+        
+        logMessage += `<br><div style="background: rgba(255, 107, 107, 0.2); padding: 10px; border-radius: 5px;">`;
+        logMessage += `<strong>💥 Dano Total Recebido: ${totalDamage}</strong>`;
+        logMessage += `</div>`;
+        
+        // Verificar jogadores derrotados
+        currentBattle.players.forEach((player, index) => {
+            if (player.hp <= 0 && player.isAlive) {
+                player.isAlive = false;
+                logMessage += `<br><span style="color: #ff4444;">💀 ${player.name} foi derrotado!</span>`;
+            }
+        });
+        
+        addBattleLog(logMessage);
+        displayBattleStatus();
+        
+        // Verificar vitória/derrota
+        const allDefeated = currentBattle.players.every(p => !p.isAlive);
+        if (allDefeated) {
+            endBattle(false);
+            return;
+        }
+        
+        // Próxima rodada
+        currentBattle.currentRound++;
+        currentBattle.battlePhase = 'mobAttack';
+        
+        // Próxima rodada: aguarda interação manual do usuário para o próximo ataque do Mob
+        currentBattle.currentRound++;
+        currentBattle.battlePhase = 'mobAttack';
+        displayBattleStatus();
+    }, 800);
+}
+
+// Finalizar batalha
+function endBattle(playerVictory) {
+    currentBattle.isInBattle = false;
+    currentBattle.battlePhase = 'battleEnd';
+    
+    let resultHTML = '';
+    
+    if (playerVictory) {
+        resultHTML = `
+            <div style="text-align: center; padding: 20px; background: rgba(76, 175, 80, 0.2); border: 2px solid #4caf50; border-radius: 10px; margin-top: 20px;">
+                <h2 style="color: #4caf50;">🎉 VITÓRIA! 🎉</h2>
+                <p style="font-size: 1.1em; margin: 15px 0;">Os jogadores derrotaram o Mob!</p>
+                <div style="text-align: left; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 5px; margin-top: 15px;">
+                    <h4>📊 Resultado Final:</h4>
+        `;
+        
+        currentBattle.players.forEach(player => {
+            const status = player.isAlive ? '✅ Vivo' : '💀 Derrotado';
+            resultHTML += `<p>${player.name}: ${player.hp}/${player.maxHP} HP - ${status}</p>`;
+        });
+        
+        resultHTML += `</div>`;
+    } else {
+        resultHTML = `
+            <div style="text-align: center; padding: 20px; background: rgba(255, 87, 34, 0.2); border: 2px solid #ff5722; border-radius: 10px; margin-top: 20px;">
+                <h2 style="color: #ff5722;">💀 DERROTA! 💀</h2>
+                <p style="font-size: 1.1em; margin: 15px 0;">Os jogadores foram derrotados pelo Mob!</p>
+                <div style="text-align: left; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 5px; margin-top: 15px;">
+                    <h4>📊 Resultado Final:</h4>
+        `;
+        
+        currentBattle.players.forEach(player => {
+            const status = player.isAlive ? '✅ Vivo' : '💀 Derrotado';
+            resultHTML += `<p>${player.name}: ${player.hp}/${player.maxHP} HP - ${status}</p>`;
+        });
+        
+        resultHTML += `</div>`;
+    }
+    
+    resultHTML += `
+        <div style="margin-top: 20px; text-align: center;">
+            <button class="btn btn-primary" onclick="showAdventureActions()">🔮 Próximo Evento</button>
+            <button class="btn btn-secondary" onclick="backToMenu()">🔙 Voltar ao Menu</button>
+        </div>
+    `;
+    
+    document.getElementById('adventureContent').insertAdjacentHTML('beforeend', resultHTML);
 }
 
 // Listener para o slider de dificuldade
